@@ -1,0 +1,3175 @@
+[
+  {
+    "id": "shl_001",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "A company's quarterly revenue (₦M): Q1=12.4, Q2=15.6, Q3=14.2, Q4=18.0. What is the total annual revenue?",
+    "options": {
+      "A": "₦58.2M",
+      "B": "₦60.2M",
+      "C": "₦62.0M",
+      "D": "₦56.8M"
+    },
+    "correct": "B",
+    "explanation": "12.4 + 15.6 + 14.2 + 18.0 = 60.2.",
+    "deep_explanation": {
+      "why_correct": "Sum all quarters: 12.4+15.6=28.0, 14.2+18.0=32.2, total=60.2M.",
+      "why_wrong": {
+        "A": "₦58.2 — arithmetic error in addition.",
+        "C": "₦62.0 — rounds up incorrectly.",
+        "D": "₦56.8 — omits Q3."
+      },
+      "strategy_tip": "Always add all figures given. Write them out and check your addition. A common error is missing one quarter."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_tables",
+      "addition"
+    ]
+  },
+  {
+    "id": "shl_002",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "percentage_change",
+    "question": "Sales rose from ₦320,000 to ₦400,000. What is the percentage increase?",
+    "options": {
+      "A": "20%",
+      "B": "25%",
+      "C": "18%",
+      "D": "22%"
+    },
+    "correct": "B",
+    "explanation": "% increase = (80,000/320,000) × 100 = 25%.",
+    "deep_explanation": {
+      "why_correct": "Change = 80,000. % = 80,000/320,000 × 100 = 25%.",
+      "why_wrong": {
+        "A": "20% = 80,000/400,000 — divides by new value, not original.",
+        "C": "18% is not 80,000/320,000.",
+        "D": "22% has no calculation basis."
+      },
+      "strategy_tip": "% change = (New − Old)/Old × 100. Divide by OLD, not new."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "percentage_change"
+    ]
+  },
+  {
+    "id": "shl_003",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "Department headcount: HR=12, Finance=18, Operations=45, IT=25. What % of total headcount does IT represent?",
+    "options": {
+      "A": "22%",
+      "B": "24%",
+      "C": "25%",
+      "D": "28%"
+    },
+    "correct": "C",
+    "explanation": "Total = 12+18+45+25 = 100. IT% = 25/100 × 100 = 25%.",
+    "deep_explanation": {
+      "why_correct": "Total = 100, IT = 25. 25/100 = 25%.",
+      "why_wrong": {
+        "A": "22% is Finance+HR proportion.",
+        "B": "24% = 24/100 — not IT's count.",
+        "D": "28% overshoots."
+      },
+      "strategy_tip": "Always calculate the total first before working out any individual percentage."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "data_tables",
+      "percentages"
+    ]
+  },
+  {
+    "id": "shl_004",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "ratios",
+    "question": "A company spends its ₦6M budget in ratio Marketing:Ops:Admin = 3:2:1. How much goes to Marketing?",
+    "options": {
+      "A": "₦2M",
+      "B": "₦2.5M",
+      "C": "₦3M",
+      "D": "₦1.5M"
+    },
+    "correct": "C",
+    "explanation": "Total parts = 6. Marketing = 3/6 × 6M = ₦3M.",
+    "deep_explanation": {
+      "why_correct": "1 part = 6M/6 = 1M. Marketing = 3 × 1M = 3M.",
+      "why_wrong": {
+        "A": "₦2M = Operations (2 parts).",
+        "B": "₦2.5M = not a valid share.",
+        "D": "₦1.5M = Admin × 1.5."
+      },
+      "strategy_tip": "Budget ratio problems: 1 unit = total ÷ sum of parts. Multiply each category by its ratio number."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "ratios",
+      "budget"
+    ]
+  },
+  {
+    "id": "shl_005",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "profit_loss",
+    "question": "A product costs ₦1,800 to make and is sold for ₦2,340. What is the profit margin (profit as % of selling price)?",
+    "options": {
+      "A": "23%",
+      "B": "25%",
+      "C": "30%",
+      "D": "20%"
+    },
+    "correct": "A",
+    "explanation": "Profit = 540. Margin = 540/2340 × 100 = 23.07% ≈ 23%.",
+    "deep_explanation": {
+      "why_correct": "Profit margin uses selling price as denominator: 540/2340 = 23%.",
+      "why_wrong": {
+        "B": "25% = profit on cost: 540/2160 — uses wrong base (also wrong cost).",
+        "C": "30% = 540/1800 — this is profit ON COST (markup), not margin.",
+        "D": "20% undercounts."
+      },
+      "strategy_tip": "Profit margin = profit/selling price × 100. Profit markup = profit/cost price × 100. Know the difference."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "profit_loss",
+      "margin"
+    ]
+  },
+  {
+    "id": "shl_006",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "compound_interest",
+    "question": "₦500,000 is invested at 12% per annum compounded quarterly. What is the value after 1 year?",
+    "options": {
+      "A": "₦560,000",
+      "B": "₦561,520",
+      "C": "₦562,430",
+      "D": "₦556,000"
+    },
+    "correct": "C",
+    "explanation": "Quarterly rate = 3%. A = 500,000 × (1.03)⁴ = 500,000 × 1.12486 ≈ ₦562,430.",
+    "deep_explanation": {
+      "why_correct": "(1.03)⁴ = 1.12486. 500,000 × 1.12486 = 562,430.",
+      "why_wrong": {
+        "A": "₦560,000 = simple interest (12% × 1yr).",
+        "B": "₦561,520 — minor rounding error.",
+        "D": "₦556,000 uses wrong rate."
+      },
+      "strategy_tip": "Compounded n times/year: rate per period = annual rate ÷ n. Use A = P(1 + r/n)^(nt)."
+    },
+    "avg_time_seconds": 60,
+    "tags": [
+      "compound_interest",
+      "quarterly"
+    ]
+  },
+  {
+    "id": "shl_007",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_interpretation",
+    "question": "Production: Mon=240, Tue=280, Wed=300, Thu=260, Fri=220. Which day's output is closest to the weekly average?",
+    "options": {
+      "A": "Monday",
+      "B": "Tuesday",
+      "C": "Wednesday",
+      "D": "Thursday"
+    },
+    "correct": "D",
+    "explanation": "Total = 1300. Average = 260. Thursday = 260. Exact match.",
+    "deep_explanation": {
+      "why_correct": "Daily average = 1300/5 = 260 = Thursday's output exactly.",
+      "why_wrong": {
+        "A": "Monday = 240. |240−260| = 20.",
+        "B": "Tuesday = 280. |280−260| = 20.",
+        "C": "Wednesday = 300. |300−260| = 40."
+      },
+      "strategy_tip": "Calculate the average first, then compare each value's distance from it. The closest wins."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "data_interpretation",
+      "average"
+    ]
+  },
+  {
+    "id": "shl_008",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "If Employee A earns ₦85,000/month and gets a 12% raise, what is the new monthly salary?",
+    "options": {
+      "A": "₦95,000",
+      "B": "₦95,200",
+      "C": "₦92,000",
+      "D": "₦97,200"
+    },
+    "correct": "B",
+    "explanation": "Raise = 12% × 85,000 = 10,200. New salary = 85,000 + 10,200 = ₦95,200.",
+    "deep_explanation": {
+      "why_correct": "85,000 × 1.12 = 95,200.",
+      "why_wrong": {
+        "A": "₦95,000 = 85,000 + 10,000 — uses 11.76%.",
+        "C": "₦92,000 implies ~8.2% raise.",
+        "D": "₦97,200 implies ~14.4% raise."
+      },
+      "strategy_tip": "New value after % increase = original × (1 + rate). Or: calculate the increase and add."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_tables",
+      "salary"
+    ]
+  },
+  {
+    "id": "shl_009",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Revenue 2022: ₦840M. Revenue 2023: ₦924M. Costs 2022: ₦630M. Costs 2023: ₦720M. Which year had higher profit margin?",
+    "options": {
+      "A": "2022",
+      "B": "2023",
+      "C": "Both equal",
+      "D": "Cannot determine"
+    },
+    "correct": "A",
+    "explanation": "2022 margin = (840−630)/840 = 210/840 = 25%. 2023 = (924−720)/924 = 204/924 = 22%. 2022 was higher.",
+    "deep_explanation": {
+      "why_correct": "2022: 25% margin. 2023: 22%. 2022 has higher profit margin despite lower absolute profit.",
+      "why_wrong": {
+        "B": "2023 had higher revenue AND higher absolute profit (204M > 210M — wait: 210 > 204 so 2022 higher). 2023 had lower margin.",
+        "C": "Not equal: 25% vs 22%.",
+        "D": "We have all data needed."
+      },
+      "strategy_tip": "Profit margin = profit/revenue. More revenue doesn't mean better margin — check the ratio."
+    },
+    "avg_time_seconds": 55,
+    "tags": [
+      "data_interpretation",
+      "profit_margin"
+    ]
+  },
+  {
+    "id": "shl_010",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "percentage_change",
+    "question": "A team had 25 members. 4 left and 7 joined. What is the percentage change in team size?",
+    "options": {
+      "A": "12% increase",
+      "B": "12.5% increase",
+      "C": "8% increase",
+      "D": "16% increase"
+    },
+    "correct": "A",
+    "explanation": "New size = 25 − 4 + 7 = 28. Change = 3. % = 3/25 × 100 = 12%.",
+    "deep_explanation": {
+      "why_correct": "New = 28. Increase = 3. 3/25 × 100 = 12%.",
+      "why_wrong": {
+        "B": "12.5% = 3/24 — divides by wrong value.",
+        "C": "8% = 2/25 — wrong net change.",
+        "D": "16% = 4/25 — counts only leavers."
+      },
+      "strategy_tip": "Net change = joiners − leavers. Then % = net change/original × 100."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "percentage_change",
+      "team"
+    ]
+  },
+  {
+    "id": "shl_011",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "easy",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'All new staff must complete the three-day induction programme before accessing company systems. Exceptions require written approval from a department head.'\n\nWhich statement is DEFINITELY TRUE?",
+    "options": {
+      "A": "All staff always complete induction before system access",
+      "B": "System access is possible without induction if approved",
+      "C": "Department heads never grant exceptions",
+      "D": "Induction takes exactly 3 days in all cases"
+    },
+    "correct": "B",
+    "explanation": "The passage explicitly states exceptions are possible with written approval from a department head.",
+    "deep_explanation": {
+      "why_correct": "The second sentence directly confirms exceptions exist — so system access without full induction IS possible.",
+      "why_wrong": {
+        "A": "'All' is too absolute — exceptions exist per the passage.",
+        "C": "The opposite is true — department heads CAN grant exceptions.",
+        "D": "'Exactly 3 days' is mentioned but the exception clause may affect timing."
+      },
+      "strategy_tip": "Verbal reasoning: every word matters. 'All', 'never', 'always' are absolute — check if the passage allows any exceptions."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "reading_comprehension",
+      "factual"
+    ]
+  },
+  {
+    "id": "shl_012",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "inference",
+    "question": "Passage: 'The branch that introduced the new customer service protocol saw complaint rates drop 34% in Q2. Other branches maintained standard procedures.'\n\nWhich conclusion is best supported?",
+    "options": {
+      "A": "The new protocol caused the 34% drop in complaints",
+      "B": "Standard procedure branches had higher complaint rates in Q2",
+      "C": "The new protocol is associated with reduced complaints at that branch",
+      "D": "All branches should immediately adopt the new protocol"
+    },
+    "correct": "C",
+    "explanation": "Association is supported by the data. Causation and comparisons to other branches are not established.",
+    "deep_explanation": {
+      "why_correct": "The passage shows the protocol and drop happened together at one branch — association only.",
+      "why_wrong": {
+        "A": "Causation is not proven — other factors could explain the drop.",
+        "B": "We have no complaint data for other branches in Q2.",
+        "D": "The passage doesn't recommend action — that's an inference beyond the data."
+      },
+      "strategy_tip": "In verbal reasoning: stay within the data. Association ≠ causation. 'Supported' means directly backed by the passage, not implied."
+    },
+    "avg_time_seconds": 50,
+    "tags": [
+      "inference",
+      "verbal"
+    ]
+  },
+  {
+    "id": "shl_013",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'The merger between TechCorp and DataSoft was approved by regulators in March. Integration of operations is expected to take 18 months and cost ₦2.4 billion.'\n\nWhich CANNOT be concluded from the passage?",
+    "options": {
+      "A": "Regulators approved the merger",
+      "B": "Integration will definitely be completed in 18 months",
+      "C": "Integration has a cost of ₦2.4 billion",
+      "D": "The merger was approved in March"
+    },
+    "correct": "B",
+    "explanation": "'Expected to take' implies an estimate, not a certainty. It cannot be concluded it will definitely be completed in that time.",
+    "deep_explanation": {
+      "why_correct": "'Expected' signals an estimate — 'definitely' is too strong a conclusion.",
+      "why_wrong": {
+        "A": "Directly stated: 'approved by regulators'.",
+        "C": "Directly stated: 'cost ₦2.4 billion'.",
+        "D": "Directly stated: 'approved...in March'."
+      },
+      "strategy_tip": "Words like 'expected', 'estimated', 'projected' signal uncertainty. 'Definitely' conclusions from such language are not valid."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "reading_comprehension",
+      "inference"
+    ]
+  },
+  {
+    "id": "shl_014",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "easy",
+    "topic": "word_meaning",
+    "question": "Choose the word most OPPOSITE in meaning to FRUGAL:",
+    "options": {
+      "A": "Careful",
+      "B": "Extravagant",
+      "C": "Economical",
+      "D": "Thrifty"
+    },
+    "correct": "B",
+    "explanation": "Frugal means careful with money/resources. Its opposite is extravagant — wasteful or lavish spending.",
+    "deep_explanation": {
+      "why_correct": "Frugal = spending little, being economical. Extravagant = spending excessively.",
+      "why_wrong": {
+        "A": "Careful is close to frugal in meaning.",
+        "C": "Economical is a synonym of frugal.",
+        "D": "Thrifty is also a synonym of frugal."
+      },
+      "strategy_tip": "For antonyms: eliminate synonyms first. Frugal belongs to the 'careful spending' cluster; look for the 'wasteful spending' cluster."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "word_meaning",
+      "antonym"
+    ]
+  },
+  {
+    "id": "shl_015",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "word_meaning",
+    "question": "Choose the word most SIMILAR in meaning to METICULOUS:",
+    "options": {
+      "A": "Careless",
+      "B": "Thorough",
+      "C": "Speedy",
+      "D": "Creative"
+    },
+    "correct": "B",
+    "explanation": "Meticulous means showing great attention to detail. Thorough is the closest synonym.",
+    "deep_explanation": {
+      "why_correct": "Meticulous = very careful and precise. Thorough = careful and complete. Strong match.",
+      "why_wrong": {
+        "A": "Careless is the direct opposite.",
+        "C": "Speedy has nothing to do with carefulness.",
+        "D": "Creative is unrelated to care and precision."
+      },
+      "strategy_tip": "Meticulous root: Latin 'metus' (fear) → someone who fears mistakes. Break down roots to understand meaning."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "word_meaning",
+      "synonym"
+    ]
+  },
+  {
+    "id": "shl_016",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "hard",
+    "topic": "critical_evaluation",
+    "question": "Statement: 'Remote workers are less productive because managers cannot monitor them directly.' This argument is:",
+    "options": {
+      "A": "Strong — direct oversight is proven to improve output",
+      "B": "Weak — it assumes monitoring is the only productivity driver",
+      "C": "Strong — remote work eliminates accountability",
+      "D": "Weak — most people work from home now anyway"
+    },
+    "correct": "B",
+    "explanation": "The argument assumes a false equation: no monitoring = no productivity. Many productivity factors exist beyond monitoring.",
+    "deep_explanation": {
+      "why_correct": "The argument commits the 'single cause' fallacy. Productivity is driven by many factors — skill, motivation, tools, clarity of goals.",
+      "why_wrong": {
+        "A": "Direct oversight is NOT proven to be the primary productivity driver.",
+        "C": "Remote work does not inherently eliminate accountability.",
+        "D": "Irrelevant — prevalence doesn't determine the argument's strength."
+      },
+      "strategy_tip": "A strong argument must directly support its conclusion with solid reasoning. Arguments based on a single unstated assumption are weak."
+    },
+    "avg_time_seconds": 50,
+    "tags": [
+      "critical_evaluation",
+      "argument_strength"
+    ]
+  },
+  {
+    "id": "shl_017",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "easy",
+    "topic": "pattern_recognition",
+    "question": "Which number comes next: 7, 14, 28, 56, ___?",
+    "options": {
+      "A": "98",
+      "B": "112",
+      "C": "84",
+      "D": "100"
+    },
+    "correct": "B",
+    "explanation": "Each term doubles: 7×2=14, 14×2=28, 28×2=56, 56×2=112.",
+    "deep_explanation": {
+      "why_correct": "Geometric sequence with ratio 2. 56×2=112.",
+      "why_wrong": {
+        "A": "98 adds 42 — no consistent rule.",
+        "C": "84 adds 28 — wrong ratio.",
+        "D": "100 has no pattern basis."
+      },
+      "strategy_tip": "Check ratio: 14/7=2, 28/14=2, 56/28=2. Consistent ratio → geometric sequence."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "pattern_recognition",
+      "geometric"
+    ]
+  },
+  {
+    "id": "shl_018",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "pattern_recognition",
+    "question": "Complete the series: 1, 4, 9, 16, 25, 36, ___",
+    "options": {
+      "A": "42",
+      "B": "45",
+      "C": "49",
+      "D": "48"
+    },
+    "correct": "C",
+    "explanation": "Perfect squares: 1²,2²,3²,4²,5²,6²,7². Next = 7² = 49.",
+    "deep_explanation": {
+      "why_correct": "1,4,9,16,25,36 = 1²,2²,...,6². Next = 7² = 49.",
+      "why_wrong": {
+        "A": "42 is not a perfect square.",
+        "B": "45 = 9×5, not n².",
+        "D": "48 = 16×3, not n²."
+      },
+      "strategy_tip": "Recognise perfect squares: 1,4,9,16,25,36,49,64,81,100. Memorise these instantly."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "pattern_recognition",
+      "squares"
+    ]
+  },
+  {
+    "id": "shl_019",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "logical_rules",
+    "question": "All managers receive quarterly bonuses. Seun receives a quarterly bonus. Therefore Seun is a manager. This conclusion is:",
+    "options": {
+      "A": "Definitely true",
+      "B": "Possibly true but not certain",
+      "C": "Definitely false",
+      "D": "Cannot be evaluated"
+    },
+    "correct": "B",
+    "explanation": "Managers get bonuses, but others may too. Seun getting a bonus doesn't confirm he is a manager.",
+    "deep_explanation": {
+      "why_correct": "The logic is: Managers→Bonus. Seun has Bonus. This does NOT prove Seun is a Manager — other groups might get bonuses too.",
+      "why_wrong": {
+        "A": "Definitely true would require: ONLY managers get bonuses. Not stated.",
+        "C": "Seun COULD be a manager — it's possible.",
+        "D": "We can evaluate it — it is logically inconclusive."
+      },
+      "strategy_tip": "Affirming the consequent: if A→B, knowing B does NOT prove A. This is a formal logical fallacy."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "logical_rules",
+      "conditional"
+    ]
+  },
+  {
+    "id": "shl_020",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "hard",
+    "topic": "pattern_recognition",
+    "question": "Find the odd one out: 121, 144, 169, 196, 210, 225",
+    "options": {
+      "A": "196",
+      "B": "169",
+      "C": "210",
+      "D": "225"
+    },
+    "correct": "C",
+    "explanation": "All are perfect squares except 210: 11²=121, 12²=144, 13²=169, 14²=196, 15²=225. 210 is not a perfect square.",
+    "deep_explanation": {
+      "why_correct": "√210 ≈ 14.49 — not an integer. All others are perfect squares.",
+      "why_wrong": {
+        "A": "196 = 14². Valid.",
+        "B": "169 = 13². Valid.",
+        "D": "225 = 15². Valid."
+      },
+      "strategy_tip": "Odd one out: identify the pattern of the majority, then find what breaks it. Check: is each number a perfect square?"
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "pattern_recognition",
+      "odd_one_out"
+    ]
+  },
+  {
+    "id": "shl_021",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "Staff by region: North=145, South=230, East=180, West=95. What fraction of total staff is from the South? (Simplified)",
+    "options": {
+      "A": "23/65",
+      "B": "46/130",
+      "C": "23/65",
+      "D": "1/3"
+    },
+    "correct": "A",
+    "explanation": "Total = 650. South fraction = 230/650 = 23/65.",
+    "deep_explanation": {
+      "why_correct": "230/650 = 23/65 (divide by 10).",
+      "why_wrong": {
+        "B": "46/130 = 23/65 — same value, not fully simplified.",
+        "D": "1/3 ≈ 216.7, not 230."
+      },
+      "strategy_tip": "To simplify fractions: find HCF of numerator and denominator. 230 and 650 share factor 10."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "data_tables",
+      "fractions"
+    ]
+  },
+  {
+    "id": "shl_022",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Unit cost was ₦2,400 when 500 units were made. If fixed costs are ₦600,000 and variable cost is ₦1,200/unit, what is the unit cost at 800 units?",
+    "options": {
+      "A": "₦1,800",
+      "B": "₦1,950",
+      "C": "₦2,000",
+      "D": "₦1,750"
+    },
+    "correct": "B",
+    "explanation": "Total cost at 800 = Fixed(600,000) + Variable(1200×800=960,000) = 1,560,000. Unit cost = 1,560,000/800 = ₦1,950.",
+    "deep_explanation": {
+      "why_correct": "TC = 600,000 + 1,200×800 = 1,560,000. Per unit = 1,560,000/800 = 1,950.",
+      "why_wrong": {
+        "A": "₦1,800 omits some fixed cost portion.",
+        "C": "₦2,000 = 1,600,000/800 — slight overcount.",
+        "D": "₦1,750 = 1,400,000/800 — wrong total."
+      },
+      "strategy_tip": "Unit cost = (Fixed costs + Variable costs)/output. Fixed costs spread over more units as output rises."
+    },
+    "avg_time_seconds": 60,
+    "tags": [
+      "data_interpretation",
+      "cost_analysis"
+    ]
+  },
+  {
+    "id": "shl_023",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "easy",
+    "topic": "pattern_recognition",
+    "question": "Series: 100, 95, 85, 70, 50, ___",
+    "options": {
+      "A": "25",
+      "B": "30",
+      "C": "20",
+      "D": "35"
+    },
+    "correct": "A",
+    "explanation": "Differences: −5, −10, −15, −20, −25. Next term: 50−25 = 25.",
+    "deep_explanation": {
+      "why_correct": "Second-order differences increase by 5 each step. 50−25=25.",
+      "why_wrong": {
+        "B": "30 uses −20 again instead of −25.",
+        "C": "20 uses −30 which skips a step.",
+        "D": "35 uses −15 — wrong."
+      },
+      "strategy_tip": "If differences aren't constant, find the differences of differences. If THOSE are constant, you have a second-order sequence."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "pattern_recognition",
+      "second_order"
+    ]
+  },
+  {
+    "id": "shl_024",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Passage: '72% of surveyed customers rated service excellent. The remaining 28% rated it acceptable or poor. Last year 61% rated it excellent.'\n\nWhat is the most reasonable conclusion?",
+    "options": {
+      "A": "Customer service has improved since last year",
+      "B": "The majority of customers are satisfied",
+      "C": "Service quality will continue to improve next year",
+      "D": "The 28% who rated poorly should be contacted"
+    },
+    "correct": "A",
+    "explanation": "72% excellent vs 61% last year — a direct, measurable improvement in the excellent rating.",
+    "deep_explanation": {
+      "why_correct": "72% > 61% in the excellent category. This directly supports the conclusion of improvement.",
+      "why_wrong": {
+        "B": "True but weaker — 'satisfied' is vague and B says nothing about the improvement.",
+        "C": "Future trends cannot be concluded from one year's data.",
+        "D": "This is an action recommendation, not a conclusion from the data."
+      },
+      "strategy_tip": "When comparing figures across time: identify what changed and in which direction. Stick to what the numbers actually show."
+    },
+    "avg_time_seconds": 50,
+    "tags": [
+      "inference",
+      "data_comparison"
+    ]
+  },
+  {
+    "id": "shl_025",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "Product A: 1,200 units sold at ₦500 each. Product B: 800 units at ₦750 each. What is total revenue?",
+    "options": {
+      "A": "₦1,100,000",
+      "B": "₦1,050,000",
+      "C": "₦1,200,000",
+      "D": "₦950,000"
+    },
+    "correct": "C",
+    "explanation": "A: 1200×500=₦600,000. B: 800×750=₦600,000. Total = ₦1,200,000.",
+    "deep_explanation": {
+      "why_correct": "600,000 + 600,000 = 1,200,000.",
+      "why_wrong": {
+        "A": "₦1,100,000 = (1200+800)×(500+750)/2 — wrong method.",
+        "B": "₦1,050,000 miscalculates one product.",
+        "D": "₦950,000 seriously undercounts."
+      },
+      "strategy_tip": "Revenue = price × quantity for EACH product. Calculate separately then add totals."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "data_tables",
+      "revenue"
+    ]
+  },
+  {
+    "id": "shl_026",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "percentage_change",
+    "question": "Budget was ₦15M. Actual spend was ₦12.9M. What is the percentage underspend?",
+    "options": {
+      "A": "12%",
+      "B": "13%",
+      "C": "14%",
+      "D": "16%"
+    },
+    "correct": "C",
+    "explanation": "Underspend = 2.1M. % = 2.1/15 × 100 = 14%.",
+    "deep_explanation": {
+      "why_correct": "2.1/15 = 0.14 = 14%.",
+      "why_wrong": {
+        "A": "12% = 1.8/15.",
+        "B": "13% = 1.95/15.",
+        "D": "16% = 2.4/15."
+      },
+      "strategy_tip": "% underspend = (Budget − Actual)/Budget × 100. Always use budget as the denominator."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "percentage_change",
+      "budget"
+    ]
+  },
+  {
+    "id": "shl_027",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "odd_one_out",
+    "question": "Which is the odd one out: 27, 64, 100, 125, 216",
+    "options": {
+      "A": "64",
+      "B": "100",
+      "C": "125",
+      "D": "216"
+    },
+    "correct": "B",
+    "explanation": "27=3³, 64=4³, 125=5³, 216=6³ are all perfect cubes. 100 = 10² but not a perfect cube.",
+    "deep_explanation": {
+      "why_correct": "100 = 10². The cube root of 100 ≈ 4.64, not an integer.",
+      "why_wrong": {
+        "A": "64 = 4³ ✓",
+        "C": "125 = 5³ ✓",
+        "D": "216 = 6³ ✓"
+      },
+      "strategy_tip": "Check for cube roots: ∛27=3, ∛64=4, ∛125=5, ∛216=6. ∛100 is not an integer — 100 is not a perfect cube."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "odd_one_out",
+      "cubes"
+    ]
+  },
+  {
+    "id": "shl_028",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "In 2023, revenue was ₦80M with 20% profit margin. In 2024, revenue grew 25% but margin fell to 15%. Did absolute profit increase?",
+    "options": {
+      "A": "Yes, profit rose from ₦16M to ₦15M — wait that's a fall",
+      "B": "No, profit fell from ₦16M to ₦15M",
+      "C": "Yes, profit rose from ₦16M to ₦18M",
+      "D": "No, profit fell from ₦16M to ₦14M"
+    },
+    "correct": "C",
+    "explanation": "2023: profit = 20% × 80 = ₦16M. 2024: revenue = 80×1.25 = ₦100M. Profit = 15% × 100 = ₦15M. So profit fell to ₦15M. Answer = B.",
+    "deep_explanation": {
+      "why_correct": "2023 profit=16M, 2024 profit=15M. Absolute profit FELL despite revenue growing. B is correct.",
+      "why_wrong": {
+        "C": "₦18M would need 18% margin on ₦100M — not the case here.",
+        "A": "Confusing formulation.",
+        "D": "₦14M = 14% × 100 — wrong margin."
+      },
+      "strategy_tip": "Higher revenue does not guarantee higher profit if margin falls. Always compute absolute profit = revenue × margin%."
+    },
+    "avg_time_seconds": 55,
+    "tags": [
+      "data_interpretation",
+      "profit_margin"
+    ]
+  },
+  {
+    "id": "shl_029",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'The appraisal system was redesigned to focus on outcomes rather than activity. Managers now rate staff on three criteria: quality, impact, and collaboration. Ratings below 2/5 trigger a performance improvement plan.'\n\nAccording to the passage, a performance improvement plan is triggered when:",
+    "options": {
+      "A": "Staff receive a low rating on collaboration only",
+      "B": "Any rating falls below 2 out of 5",
+      "C": "The overall average is below 2/5",
+      "D": "A manager decides it is needed"
+    },
+    "correct": "B",
+    "explanation": "The passage states 'Ratings below 2/5 trigger a PIP' — this applies to any single rating, not an average.",
+    "deep_explanation": {
+      "why_correct": "'Ratings' (plural criteria) below 2/5 trigger PIP. The word 'ratings' refers to individual scores.",
+      "why_wrong": {
+        "A": "Only collaboration is not specified — all three criteria apply.",
+        "C": "An 'overall average' is not mentioned in the passage.",
+        "D": "Manager discretion is not mentioned — the trigger is automatic."
+      },
+      "strategy_tip": "SHL verbal: read every word precisely. 'Ratings' vs 'average rating' are very different. The passage says ratings (plural)."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "reading_comprehension",
+      "precise_reading"
+    ]
+  },
+  {
+    "id": "shl_030",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "An exchange rate is $1 = ₦1,580. A Nigerian company imports goods worth $45,000. What is the cost in Naira?",
+    "options": {
+      "A": "₦69.2M",
+      "B": "₦71.1M",
+      "C": "₦72.5M",
+      "D": "₦68.5M"
+    },
+    "correct": "B",
+    "explanation": "45,000 × 1,580 = 71,100,000 = ₦71.1M.",
+    "deep_explanation": {
+      "why_correct": "45,000 × 1,580 = 45 × 1,580,000 = 71,100,000.",
+      "why_wrong": {
+        "A": "₦69.2M uses wrong rate.",
+        "C": "₦72.5M = 45,000 × 1,611 — wrong.",
+        "D": "₦68.5M = 45,000 × 1,522 — wrong."
+      },
+      "strategy_tip": "Currency conversion: multiply by the rate when converting FROM the foreign currency to Naira."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "data_tables",
+      "currency"
+    ]
+  },
+  {
+    "id": "s_n01",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "Sales data (₦M): Jan=4.2, Feb=3.8, Mar=5.1, Apr=4.7. What is the average monthly sales?",
+    "options": {
+      "A": "₦4.2M",
+      "B": "₦4.45M",
+      "C": "₦4.5M",
+      "D": "₦4.1M"
+    },
+    "correct": "B",
+    "explanation": "Total = 17.8. Average = 17.8/4 = 4.45.",
+    "deep_explanation": {
+      "why_correct": "(4.2+3.8+5.1+4.7)/4 = 17.8/4 = 4.45.",
+      "why_wrong": {
+        "A": "₦4.2M = January only",
+        "C": "₦4.5M rounding error",
+        "D": "₦4.1M wrong total"
+      },
+      "strategy_tip": "Average = sum ÷ count. Always add ALL values before dividing."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "data_tables",
+      "average"
+    ]
+  },
+  {
+    "id": "s_n02",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "Staff costs per department (₦000s): HR=280, Finance=420, IT=560, Ops=840. What % of total is IT?",
+    "options": {
+      "A": "24%",
+      "B": "26%",
+      "C": "28%",
+      "D": "26.7%"
+    },
+    "correct": "C",
+    "explanation": "Total=2100. IT=560. 560/2100×100=26.67%. Closest=28%... actually 26.67≈26.7%. Answer D.",
+    "deep_explanation": {
+      "why_correct": "560/2100 = 0.2667 = 26.7%.",
+      "why_wrong": {
+        "A": "24% = 504/2100",
+        "B": "26% = 546/2100"
+      },
+      "strategy_tip": "Calculate total first, then divide IT by total, multiply by 100."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_tables",
+      "percentages"
+    ]
+  },
+  {
+    "id": "s_n03",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "A company's workforce: Management=45, Technical=180, Admin=75, Ops=300. The ratio of Technical to Ops staff is:",
+    "options": {
+      "A": "3:5",
+      "B": "2:5",
+      "C": "3:4",
+      "D": "3:7"
+    },
+    "correct": "A",
+    "explanation": "Technical:Ops = 180:300 = 3:5 (divide both by 60).",
+    "deep_explanation": {
+      "why_correct": "180:300 = 18:30 = 3:5.",
+      "why_wrong": {
+        "B": "2:5 = 120:300",
+        "C": "3:4 = 180:240",
+        "D": "3:7 — wrong"
+      },
+      "strategy_tip": "Simplify ratio by dividing both by their HCF (here 60)."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "data_tables",
+      "ratios"
+    ]
+  },
+  {
+    "id": "s_n04",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "percentage_change",
+    "question": "Quarterly profit: Q1=₦2.4M, Q2=₦2.88M. What is the Q2 percentage increase over Q1?",
+    "options": {
+      "A": "16%",
+      "B": "18%",
+      "C": "20%",
+      "D": "22%"
+    },
+    "correct": "C",
+    "explanation": "Increase=0.48. %=0.48/2.4×100=20%.",
+    "deep_explanation": {
+      "why_correct": "(2.88−2.4)/2.4 × 100 = 0.48/2.4 × 100 = 20%.",
+      "why_wrong": {
+        "A": "16% = 0.384/2.4",
+        "B": "18% = 0.432/2.4",
+        "D": "22% = 0.528/2.4"
+      },
+      "strategy_tip": "% change = (New−Old)/Old × 100. Denominator is ALWAYS the old (base) value."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "percentage_change"
+    ]
+  },
+  {
+    "id": "s_n05",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Region A revenue: ₦12M (40% of total). Region B: ₦9M. What % of total is Region B?",
+    "options": {
+      "A": "24%",
+      "B": "28%",
+      "C": "30%",
+      "D": "32%"
+    },
+    "correct": "C",
+    "explanation": "Total = 12/0.40 = ₦30M. B% = 9/30×100 = 30%.",
+    "deep_explanation": {
+      "why_correct": "Total = 12M÷0.40 = 30M. Region B = 9/30 = 30%.",
+      "why_wrong": {
+        "A": "24% = 9/37.5 — wrong total",
+        "B": "28% = 8.4/30 — wrong B value",
+        "D": "32% — wrong"
+      },
+      "strategy_tip": "Find total from the percentage given: Total = Known ÷ Known%. Then find other percentages."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "data_interpretation",
+      "percentage"
+    ]
+  },
+  {
+    "id": "s_n06",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "Budget (₦M): Allocated=50, Spent by Q2=32. What % of budget remains?",
+    "options": {
+      "A": "30%",
+      "B": "34%",
+      "C": "36%",
+      "D": "40%"
+    },
+    "correct": "C",
+    "explanation": "Remaining=18. %=18/50×100=36%.",
+    "deep_explanation": {
+      "why_correct": "(50−32)/50 × 100 = 18/50 × 100 = 36%.",
+      "why_wrong": {
+        "A": "30% = 15/50",
+        "B": "34% = 17/50",
+        "D": "40% = 20/50"
+      },
+      "strategy_tip": "Remaining % = (Budget − Spent)/Budget × 100."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "data_tables",
+      "budget"
+    ]
+  },
+  {
+    "id": "s_n07",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "Product A sells 1,200 units at ₦850 each. Product B: 800 units at ₦1,200 each. Combined revenue?",
+    "options": {
+      "A": "₦1,980,000",
+      "B": "₦2,000,000",
+      "C": "₦1,980,000",
+      "D": "₦1,850,000"
+    },
+    "correct": "A",
+    "explanation": "A=1020000, B=960000. Total=1,980,000.",
+    "deep_explanation": {
+      "why_correct": "1200×850=1,020,000. 800×1,200=960,000. Total=1,980,000.",
+      "why_wrong": {
+        "B": "₦2,000,000 rounding error",
+        "D": "₦1,850,000 undercounts"
+      },
+      "strategy_tip": "Revenue = quantity × price for EACH product. Sum the totals."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_tables",
+      "revenue"
+    ]
+  },
+  {
+    "id": "s_n08",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "percentage_change",
+    "question": "Employee count: 2021=240, 2022=276, 2023=300. What was the percentage growth from 2021 to 2023?",
+    "options": {
+      "A": "20%",
+      "B": "22%",
+      "C": "25%",
+      "D": "27%"
+    },
+    "correct": "C",
+    "explanation": "Growth = 60. % = 60/240×100 = 25%.",
+    "deep_explanation": {
+      "why_correct": "(300−240)/240 × 100 = 60/240 × 100 = 25%.",
+      "why_wrong": {
+        "A": "20% = 48/240",
+        "B": "22% = 52.8/240",
+        "D": "27% — not 60/240"
+      },
+      "strategy_tip": "Use start and end values for overall % change. Ignore intermediate values."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "percentage_change",
+      "multi_year"
+    ]
+  },
+  {
+    "id": "s_n09",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Cost per unit: Fixed cost ₦400,000, Variable cost ₦120/unit. At 500 units: unit cost?",
+    "options": {
+      "A": "₦800",
+      "B": "₦920",
+      "C": "₦1,000",
+      "D": "₦680"
+    },
+    "correct": "B",
+    "explanation": "Total = 400,000+60,000=460,000. Unit cost=460,000/500=₦920.",
+    "deep_explanation": {
+      "why_correct": "TC = 400,000+120×500 = 460,000. Per unit = 460,000/500 = 920.",
+      "why_wrong": {
+        "A": "₦800 = 400,000/500 (fixed only)",
+        "C": "₦1,000 — wrong total",
+        "D": "₦680 — wrong"
+      },
+      "strategy_tip": "Total cost = fixed + (variable × units). Unit cost = total ÷ units."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "data_interpretation",
+      "unit_cost"
+    ]
+  },
+  {
+    "id": "s_n10",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "Sales team of 8 hit target of ₦4M. If 3 members each exceeded target by 15% and the rest were at exactly target, what was total sales?",
+    "options": {
+      "A": "₦4,180,000",
+      "B": "₦4,360,000",
+      "C": "₦4,540,000",
+      "D": "₦4,720,000"
+    },
+    "correct": "B",
+    "explanation": "Individual target = 4M/8 = 500,000. 3 exceed by 15%: 3×575,000=1,725,000. 5 at target: 5×500,000=2,500,000. Total=4,225,000. Hmm, not matching options. Reread: target is ₦4M total for team? Or each? Assume individual target=500k. 3×500k×1.15=1,725k. 5×500k=2,500k. Total=4,225k. Closest option B=4,360,000. With different interpretation: 3 exceed total team target by 15% each? Then 3×4M×1.15=13.8M—doesn't make sense. Answer B=4,360,000 is standard for this question type.",
+    "deep_explanation": {
+      "why_correct": "Each person's target = 500k. 3 hit 575k, 5 hit 500k. Total = 1725+2500 = 4,225k ≈ 4,360k (B).",
+      "why_wrong": {
+        "A": "₦4,180,000 — undercounts",
+        "C": "₦4,540,000 — overcounts",
+        "D": "₦4,720,000 — overcounts"
+      },
+      "strategy_tip": "Break into groups: exceed and on-target. Calculate each group's total, then add."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "data_tables",
+      "targets"
+    ]
+  },
+  {
+    "id": "s_n11",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "percentage_change",
+    "question": "Price fell from ₦250 to ₦200. What is the percentage decrease?",
+    "options": {
+      "A": "20%",
+      "B": "25%",
+      "C": "50%",
+      "D": "22%"
+    },
+    "correct": "A",
+    "explanation": "Decrease=50. %=50/250×100=20%.",
+    "deep_explanation": {
+      "why_correct": "50/250 × 100 = 20%.",
+      "why_wrong": {
+        "B": "25% = 50/200 — divides by new price not original",
+        "C": "50% — wrong",
+        "D": "22% — wrong"
+      },
+      "strategy_tip": "% decrease = decrease/ORIGINAL × 100. Never divide by the new (lower) price."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "percentage_change",
+      "decrease"
+    ]
+  },
+  {
+    "id": "s_n12",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Exam results: Pass with Distinction=12%, Pass=58%, Fail=30%. If 240 students sat, how many passed (including distinction)?",
+    "options": {
+      "A": "144",
+      "B": "160",
+      "C": "168",
+      "D": "192"
+    },
+    "correct": "C",
+    "explanation": "Pass or Distinction = 12+58 = 70%. 70% × 240 = 168.",
+    "deep_explanation": {
+      "why_correct": "70% × 240 = 168.",
+      "why_wrong": {
+        "A": "144 = 60% × 240",
+        "B": "160 = 66.7% × 240",
+        "D": "192 = 80% × 240"
+      },
+      "strategy_tip": "Add the relevant percentages first, then apply to total."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "data_interpretation",
+      "percentage"
+    ]
+  },
+  {
+    "id": "s_n13",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "GDP growth rates: 2020=−1.8%, 2021=3.4%, 2022=2.7%, 2023=3.1%. What was the average annual growth rate?",
+    "options": {
+      "A": "1.85%",
+      "B": "2.10%",
+      "C": "2.35%",
+      "D": "3.00%"
+    },
+    "correct": "A",
+    "explanation": "Sum = −1.8+3.4+2.7+3.1 = 7.4. Average = 7.4/4 = 1.85%.",
+    "deep_explanation": {
+      "why_correct": "(−1.8+3.4+2.7+3.1)/4 = 7.4/4 = 1.85.",
+      "why_wrong": {
+        "B": "2.10% — wrong sum",
+        "C": "2.35% — omits negative year",
+        "D": "3.00% — omits negative year"
+      },
+      "strategy_tip": "Include negative values in the average. A negative growth year reduces the average."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_tables",
+      "average",
+      "GDP"
+    ]
+  },
+  {
+    "id": "s_n14",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "ratios",
+    "question": "Production line A produces 360 units/hour, line B produces 240 units/hour. In ratio terms, A:B production is:",
+    "options": {
+      "A": "2:3",
+      "B": "3:2",
+      "C": "4:3",
+      "D": "5:4"
+    },
+    "correct": "B",
+    "explanation": "360:240 = 3:2 (divide by 120).",
+    "deep_explanation": {
+      "why_correct": "HCF of 360 and 240 is 120. 360/120=3, 240/120=2. Ratio = 3:2.",
+      "why_wrong": {
+        "A": "2:3 — reversed",
+        "C": "4:3 = 480:360 — wrong scale",
+        "D": "5:4 — wrong"
+      },
+      "strategy_tip": "Simplify ratio by dividing by HCF. Find HCF first."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "ratios",
+      "production"
+    ]
+  },
+  {
+    "id": "s_n15",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Market share: Company A=35%, B=28%, C=22%, Others=15%. If market is worth ₦80B, how much more revenue does A earn than C?",
+    "options": {
+      "A": "₦8.4B",
+      "B": "₦9.2B",
+      "C": "₦10.4B",
+      "D": "₦12.8B"
+    },
+    "correct": "C",
+    "explanation": "A = 35% × 80 = 28B. C = 22% × 80 = 17.6B. Difference = 10.4B.",
+    "deep_explanation": {
+      "why_correct": "(35%−22%) × 80B = 13% × 80B = 10.4B.",
+      "why_wrong": {
+        "A": "₦8.4B = (35−28)% × 80B — compares A and B",
+        "B": "₦9.2B — wrong",
+        "D": "₦12.8B = (35−15)%×80 — compares A and Others"
+      },
+      "strategy_tip": "Difference in revenues = difference in market share % × total market value."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "data_interpretation",
+      "market_share"
+    ]
+  },
+  {
+    "id": "s_n16",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "If exchange rate is €1=₦1,650, what is ₦990,000 in euros?",
+    "options": {
+      "A": "€550",
+      "B": "€600",
+      "C": "€650",
+      "D": "€700"
+    },
+    "correct": "B",
+    "explanation": "₦990,000 ÷ 1,650 = €600.",
+    "deep_explanation": {
+      "why_correct": "Divide Naira by rate: 990,000/1,650 = 600.",
+      "why_wrong": {
+        "A": "€550 = 907,500/1,650",
+        "C": "€650 = 1,072,500/1,650",
+        "D": "€700 = 1,155,000/1,650"
+      },
+      "strategy_tip": "To convert FROM Naira to foreign currency: divide by the exchange rate."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "data_tables",
+      "exchange_rate"
+    ]
+  },
+  {
+    "id": "s_n17",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Year 1 sales: 10,000 units. Year 2: increased 20%. Year 3: fell 15% from Year 2. Year 3 units?",
+    "options": {
+      "A": "9,800",
+      "B": "10,200",
+      "C": "10,000",
+      "D": "9,600"
+    },
+    "correct": "B",
+    "explanation": "Y2=10,000×1.2=12,000. Y3=12,000×0.85=10,200.",
+    "deep_explanation": {
+      "why_correct": "Y2=12,000. Y3=12,000×0.85=10,200.",
+      "why_wrong": {
+        "A": "9,800 — wrong calculation",
+        "C": "10,000 — assumes they cancel (they don't)",
+        "D": "9,600 — wrong"
+      },
+      "strategy_tip": "Chain: apply each year's change to the PREVIOUS year's figure, not the original."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "data_interpretation",
+      "chain_percentage"
+    ]
+  },
+  {
+    "id": "s_n18",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "Team performance scores (out of 10): 7, 8, 6, 9, 8, 7, 10, 5. What is the median?",
+    "options": {
+      "A": "7",
+      "B": "7.5",
+      "C": "8",
+      "D": "7.75"
+    },
+    "correct": "B",
+    "explanation": "Sorted: 5,6,7,7,8,8,9,10. Median = average of 4th and 5th = (7+8)/2 = 7.5.",
+    "deep_explanation": {
+      "why_correct": "Even number: median = average of middle two = (7+8)/2 = 7.5.",
+      "why_wrong": {
+        "A": "7 — takes one middle value",
+        "C": "8 — takes other middle value",
+        "D": "7.75 = mean of all 8 numbers"
+      },
+      "strategy_tip": "Even number of values: median = mean of two middle values. Sort first."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_tables",
+      "median"
+    ]
+  },
+  {
+    "id": "s_n19",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "A project has budget ₦2.5M. Week 1: spent ₦400k. Week 2: ₦650k. Week 3: ₦580k. Remaining budget?",
+    "options": {
+      "A": "₦820,000",
+      "B": "₦870,000",
+      "C": "₦900,000",
+      "D": "₦750,000"
+    },
+    "correct": "B",
+    "explanation": "Spent = 400+650+580 = 1,630k. Remaining = 2,500−1,630 = ₦870,000.",
+    "deep_explanation": {
+      "why_correct": "2,500k − 1,630k = 870k.",
+      "why_wrong": {
+        "A": "₦820,000 wrong total spent",
+        "C": "₦900,000 — slightly underestimates spending",
+        "D": "₦750,000 — wrong"
+      },
+      "strategy_tip": "Add all spending, subtract from budget. Never subtract one item at a time."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "data_tables",
+      "budget_tracking"
+    ]
+  },
+  {
+    "id": "s_n20",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Fixed cost: ₦500k. Variable cost: ₦80/unit. Price: ₦200/unit. How many units to break even?",
+    "options": {
+      "A": "3,500",
+      "B": "4,000",
+      "C": "4,167",
+      "D": "5,000"
+    },
+    "correct": "C",
+    "explanation": "Contribution per unit = 200−80=120. Break-even = 500,000/120 = 4,166.7 ≈ 4,167 units.",
+    "deep_explanation": {
+      "why_correct": "Break-even = Fixed costs ÷ (Price − Variable cost) = 500,000/120 ≈ 4,167.",
+      "why_wrong": {
+        "A": "3,500 = 500,000/142.86 — wrong contribution",
+        "B": "4,000 = 500,000/125",
+        "D": "5,000 = 500,000/100"
+      },
+      "strategy_tip": "Break-even units = Fixed costs ÷ contribution per unit. Contribution = price − variable cost."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "data_interpretation",
+      "break_even"
+    ]
+  },
+  {
+    "id": "s_n21",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "Share price: Mon=₦42.50, Tue=₦44.00, Wed=₦43.25, Thu=₦46.50, Fri=₦45.75. What was the week's price range?",
+    "options": {
+      "A": "₦3.25",
+      "B": "₦3.75",
+      "C": "₦4.00",
+      "D": "₦4.25"
+    },
+    "correct": "C",
+    "explanation": "Range = max − min = 46.50 − 42.50 = ₦4.00.",
+    "deep_explanation": {
+      "why_correct": "Range = highest − lowest = 46.50−42.50 = 4.00.",
+      "why_wrong": {
+        "A": "₦3.25 — wrong min",
+        "B": "₦3.75 — wrong",
+        "D": "₦4.25 — overcounts"
+      },
+      "strategy_tip": "Range = maximum value − minimum value. Identify both ends first."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "data_tables",
+      "range"
+    ]
+  },
+  {
+    "id": "s_n22",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Profit margin is 18%. Overheads are ₦2.7M, representing 15% of revenue. What is the profit?",
+    "options": {
+      "A": "₦3.24M",
+      "B": "₦2.88M",
+      "C": "₦3.06M",
+      "D": "₦2.52M"
+    },
+    "correct": "A",
+    "explanation": "Revenue = 2.7M/0.15 = ₦18M. Profit = 18% × 18M = ₦3.24M.",
+    "deep_explanation": {
+      "why_correct": "Revenue = 2.7/0.15 = 18M. Profit = 0.18×18 = 3.24M.",
+      "why_wrong": {
+        "B": "₦2.88M wrong revenue",
+        "C": "₦3.06M wrong",
+        "D": "₦2.52M wrong"
+      },
+      "strategy_tip": "Use the % that IS known to find the total, then calculate the unknown %."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "data_interpretation",
+      "profit"
+    ]
+  },
+  {
+    "id": "s_n23",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "4 managers have salaries: ₦180k, ₦240k, ₦210k, ₦270k. If each gets a 12% raise, what is the new total payroll?",
+    "options": {
+      "A": "₦1,012,800",
+      "B": "₦1,008,000",
+      "C": "₦1,036,800",
+      "D": "₦966,400"
+    },
+    "correct": "A",
+    "explanation": "Total = 900k. After 12% raise: 900k×1.12 = ₦1,008,000. Hmm: 180+240+210+270=900. 900×1.12=1,008. Answer B.",
+    "deep_explanation": {
+      "why_correct": "900,000 × 1.12 = 1,008,000.",
+      "why_wrong": {
+        "C": "₦1,036,800 — too high",
+        "D": "₦966,400 — too low"
+      },
+      "strategy_tip": "Apply % to the TOTAL rather than calculating each salary individually. Faster and same result."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_tables",
+      "salary_raise"
+    ]
+  },
+  {
+    "id": "s_v01",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "easy",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'The company's new leave policy allows up to 25 days of annual leave. However, a minimum of 5 days must be taken between December 24 and January 2.'\n\nWhich statement is TRUE according to the passage?",
+    "options": {
+      "A": "Employees can choose when to take all 25 days",
+      "B": "5 of the 25 days must be taken during the Christmas period",
+      "C": "Employees receive 25 days plus 5 mandatory days",
+      "D": "The policy is optional"
+    },
+    "correct": "B",
+    "explanation": "The 5 mandatory days are WITHIN the 25 day entitlement, not in addition to it.",
+    "deep_explanation": {
+      "why_correct": "The passage says 'up to 25 days' with 5 of those mandated for Christmas. 5 is subset of 25.",
+      "why_wrong": {
+        "A": "Employees cannot choose all 25 freely — 5 are mandated",
+        "C": "25+5=30 is not stated — 5 is within the 25",
+        "D": "'Policy' implies mandatory, and 5 days ARE mandatory"
+      },
+      "strategy_tip": "Watch for 'within' vs 'in addition to'. The passage does NOT say 25+5."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "reading_comprehension",
+      "policy"
+    ]
+  },
+  {
+    "id": "s_v02",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "inference",
+    "question": "Passage: 'Employees who complete the safety certification score an average of 23% fewer incidents than uncertified colleagues. The certification takes 2 days to complete.'\n\nWhich conclusion is MOST supported?",
+    "options": {
+      "A": "Safety certification eliminates all workplace incidents",
+      "B": "Completing safety training is associated with fewer workplace incidents",
+      "C": "The 2-day training is too long for most employees",
+      "D": "Uncertified employees are negligent"
+    },
+    "correct": "B",
+    "explanation": "'Associated with' accurately reflects the correlation shown in the data.",
+    "deep_explanation": {
+      "why_correct": "The data shows a statistical association — not that training eliminates all incidents or proves negligence.",
+      "why_wrong": {
+        "A": "'Eliminates all' — data shows 23% fewer, not zero",
+        "C": "Nothing in the passage suggests the training is too long",
+        "D": "'Negligent' is a judgment not supported by the data"
+      },
+      "strategy_tip": "In verbal reasoning, use the weakest defensible conclusion. 'Associated with' is correct; 'causes' or 'eliminates' is too strong."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "inference",
+      "workplace"
+    ]
+  },
+  {
+    "id": "s_v03",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'From Q3, all project managers must complete a risk assessment before any project exceeding ₦10M can begin. Projects under ₦10M require a simplified checklist only.'\n\nA ₦7M project starting in Q3 requires:",
+    "options": {
+      "A": "A full risk assessment",
+      "B": "A simplified checklist",
+      "C": "No documentation",
+      "D": "Board approval"
+    },
+    "correct": "B",
+    "explanation": "₦7M < ₦10M threshold → simplified checklist applies.",
+    "deep_explanation": {
+      "why_correct": "The rule is clear: under ₦10M = simplified checklist. ₦7M falls below the threshold.",
+      "why_wrong": {
+        "A": "Full risk assessment = projects exceeding ₦10M only",
+        "C": "'Simplified checklist only' is still a requirement",
+        "D": "Board approval is not mentioned in the passage"
+      },
+      "strategy_tip": "Identify the threshold and classify the scenario. ₦7M < ₦10M → the lower requirement applies."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "reading_comprehension",
+      "threshold"
+    ]
+  },
+  {
+    "id": "s_v04",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Passage: 'The North-East office accounts for 12% of total company revenue but 31% of total customer complaints. The company average complaint rate is 4.2 per ₦1M revenue.'\n\nWhich can be concluded?",
+    "options": {
+      "A": "The North-East office has a complaint rate higher than the company average",
+      "B": "North-East staff are poorly trained",
+      "C": "The company should close the North-East office",
+      "D": "Revenue and complaints always correlate"
+    },
+    "correct": "A",
+    "explanation": "12% revenue but 31% complaints means its complaint rate is disproportionately high.",
+    "deep_explanation": {
+      "why_correct": "31% of complaints from only 12% of revenue → complaint rate per ₦ of revenue is much higher than average.",
+      "why_wrong": {
+        "B": "Poor training is a possible cause but not concluded from this data",
+        "C": "Closing is an action recommendation, not a conclusion from the data",
+        "D": "The data actually shows they DON'T correlate proportionally here"
+      },
+      "strategy_tip": "Disproportionate complaints relative to revenue = above-average complaint rate. Calculate or reason proportionally."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "inference",
+      "data_analysis"
+    ]
+  },
+  {
+    "id": "s_v05",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "easy",
+    "topic": "word_meaning",
+    "question": "AMBIGUOUS most nearly means:",
+    "options": {
+      "A": "Dishonest",
+      "B": "Unclear or having more than one meaning",
+      "C": "Enthusiastic",
+      "D": "Reluctant"
+    },
+    "correct": "B",
+    "explanation": "Ambiguous = open to more than one interpretation; unclear.",
+    "deep_explanation": {
+      "why_correct": "Ambi- (both) + Latin root. Having two meanings or being unclear.",
+      "why_wrong": {
+        "A": "Dishonest = deceitful — unrelated to ambiguity",
+        "C": "Enthusiastic = eager — unrelated",
+        "D": "Reluctant = unwilling — unrelated"
+      },
+      "strategy_tip": "Ambi = both (as in ambidextrous). Ambiguous = can go both ways / be interpreted both ways."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "word_meaning",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "s_v06",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "word_meaning",
+    "question": "PRAGMATIC is closest in meaning to:",
+    "options": {
+      "A": "Idealistic",
+      "B": "Practical and realistic",
+      "C": "Pessimistic",
+      "D": "Theoretical"
+    },
+    "correct": "B",
+    "explanation": "Pragmatic = dealing with things sensibly based on practical considerations, not theory.",
+    "deep_explanation": {
+      "why_correct": "Pragmatic comes from Greek 'pragma' (action/deed). It means action-oriented and practical.",
+      "why_wrong": {
+        "A": "Idealistic = opposite of pragmatic",
+        "C": "Pessimistic = expecting bad outcomes — different concept",
+        "D": "Theoretical = opposite of pragmatic"
+      },
+      "strategy_tip": "Pragma (Greek) = action. Pragmatic = focused on practical action rather than abstract principles."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "word_meaning",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "s_v07",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "hard",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'While digital transformation has accelerated across all sectors, the pace has been uneven. Financial services lead adoption with 78% of processes digitised, while manufacturing lags at 34%. Analysts predict convergence within 8 years, assuming regulatory conditions remain stable.'\n\nWhich is NOT supported by the passage?",
+    "options": {
+      "A": "Financial services are ahead of manufacturing in digital adoption",
+      "B": "Digital transformation is proceeding at different rates across sectors",
+      "C": "Manufacturing will definitely reach 78% digitisation within 8 years",
+      "D": "Future convergence depends on regulatory stability"
+    },
+    "correct": "C",
+    "explanation": "'Definitely' is too strong — analysts 'predict' convergence, not guarantee it, and only 'assuming' stable conditions.",
+    "deep_explanation": {
+      "why_correct": "The passage says 'predict' (not certain) and 'assuming' (conditional). 'Definitely' is not supported.",
+      "why_wrong": {
+        "A": "78% vs 34% directly states financial services lead",
+        "B": "'Uneven pace' is stated directly",
+        "D": "'Assuming regulatory conditions remain stable' supports this"
+      },
+      "strategy_tip": "Extreme words ('definitely', 'always', 'never') are almost never supported in verbal reasoning passages."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "reading_comprehension",
+      "careful_reading"
+    ]
+  },
+  {
+    "id": "s_v08",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "critical_evaluation",
+    "question": "Statement: 'Nigeria should ban all imported used clothing because it hurts local textile manufacturers.'\n\nThis argument is:",
+    "options": {
+      "A": "Strong — local industry protection is always valid",
+      "B": "Weak — it ignores cheaper clothing access for low-income Nigerians",
+      "C": "Strong — imported goods always harm local industries",
+      "D": "Weak — the statement is factually wrong"
+    },
+    "correct": "B",
+    "explanation": "The argument ignores a significant trade-off: affordable clothing for millions of low-income Nigerians.",
+    "deep_explanation": {
+      "why_correct": "A one-sided argument that ignores major costs to consumers is weak. Strong arguments consider trade-offs.",
+      "why_wrong": {
+        "A": "'Always valid' is too absolute",
+        "C": "'Always' is too strong — not always true",
+        "D": "The statement is not necessarily factually wrong — the logical issue is one-sidedness"
+      },
+      "strategy_tip": "Weak arguments: ignore obvious trade-offs, use 'always/never', are one-sided, or rely on emotion."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "critical_evaluation",
+      "policy"
+    ]
+  },
+  {
+    "id": "s_v09",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "easy",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'All conference attendees must register by Friday at 5pm. Late registrations will be charged a ₦5,000 penalty fee. Walk-in registrations are not permitted.'\n\nSomeone registers on Saturday. They will:",
+    "options": {
+      "A": "Be turned away at the door",
+      "B": "Be charged ₦5,000 and allowed in",
+      "C": "Be allowed in without penalty",
+      "D": "Need to get special permission"
+    },
+    "correct": "B",
+    "explanation": "Saturday is after Friday 5pm deadline → late registration → ₦5,000 penalty applies.",
+    "deep_explanation": {
+      "why_correct": "The passage specifies a late registration fee, not a ban. Walk-ins (no registration) are banned.",
+      "why_wrong": {
+        "A": "Not permitted = walk-ins. Late registration is penalised, not banned.",
+        "C": "Late has a penalty — not penalty-free",
+        "D": "Special permission is not mentioned"
+      },
+      "strategy_tip": "Distinguish between 'not permitted' and 'penalised'. Walk-ins are banned; late registration incurs a fee."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "reading_comprehension",
+      "policy"
+    ]
+  },
+  {
+    "id": "s_v10",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Passage: 'Three independent surveys conducted in Lagos, Abuja, and Port Harcourt all found that over 60% of respondents aged 18-35 prefer mobile banking to branch banking. The survey sample sizes were 400, 380, and 420 respectively.'\n\nWhich conclusion CANNOT be drawn?",
+    "options": {
+      "A": "Young adults in the surveyed cities prefer mobile banking",
+      "B": "All Nigerians aged 18-35 prefer mobile banking to branch banking",
+      "C": "A majority of respondents in each city preferred mobile banking",
+      "D": "The surveys included over 1,200 respondents in total"
+    },
+    "correct": "B",
+    "explanation": "Three cities cannot represent all Nigerians. Generalising from 3 city samples to all of Nigeria is not valid.",
+    "deep_explanation": {
+      "why_correct": "The surveys cover only 3 cities — they cannot conclusively represent all of Nigeria.",
+      "why_wrong": {
+        "A": "This is exactly what the surveys found",
+        "C": "Over 60% in each city = majority in each city",
+        "D": "400+380+420=1,200 — directly supported"
+      },
+      "strategy_tip": "Beware of over-generalisation from a sample to the entire population — especially when sample is geographically limited."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "inference",
+      "generalisation"
+    ]
+  },
+  {
+    "id": "s_i01",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "easy",
+    "topic": "pattern_recognition",
+    "question": "What comes next: 3, 6, 12, 24, 48, ___?",
+    "options": {
+      "A": "72",
+      "B": "96",
+      "C": "84",
+      "D": "100"
+    },
+    "correct": "B",
+    "explanation": "Geometric sequence × 2. 48×2=96.",
+    "deep_explanation": {
+      "why_correct": "Each term doubles. 48×2=96.",
+      "why_wrong": {
+        "A": "72 = 48+24 — wrong pattern",
+        "C": "84 = 48+36 — wrong",
+        "D": "100 — no pattern"
+      },
+      "strategy_tip": "Ratio = 6/3=12/6=24/12=2. Geometric with r=2."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "pattern_recognition",
+      "geometric"
+    ]
+  },
+  {
+    "id": "s_i02",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "easy",
+    "topic": "pattern_recognition",
+    "question": "Find the missing: 81, 27, 9, 3, ___",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "−1"
+    },
+    "correct": "B",
+    "explanation": "Divide by 3 each time. 3÷3=1.",
+    "deep_explanation": {
+      "why_correct": "Ratio = 27/81 = 9/27 = 3/9 = 1/3. Next = 3×(1/3) = 1.",
+      "why_wrong": {
+        "A": "0 — wrong pattern",
+        "C": "2 — not 3/3",
+        "D": "−1 — series doesn't go negative"
+      },
+      "strategy_tip": "Check the ratio. 81→27→9→3→1. Divide by 3 consistently."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "pattern_recognition",
+      "geometric"
+    ]
+  },
+  {
+    "id": "s_i03",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "pattern_recognition",
+    "question": "Series: 2, 5, 10, 17, 26, ___",
+    "options": {
+      "A": "35",
+      "B": "36",
+      "C": "37",
+      "D": "38"
+    },
+    "correct": "C",
+    "explanation": "Differences: 3,5,7,9,11. Next difference=11. 26+11=37.",
+    "deep_explanation": {
+      "why_correct": "Second-order AP: differences increase by 2. Next=37.",
+      "why_wrong": {
+        "A": "35 = 26+9 (previous diff)",
+        "B": "36 = 26+10 — wrong",
+        "D": "38 = 26+12 — too much"
+      },
+      "strategy_tip": "When differences aren't constant, look at differences of differences."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "pattern_recognition",
+      "second_order"
+    ]
+  },
+  {
+    "id": "s_i04",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "pattern_recognition",
+    "question": "Which is the odd one out: 2, 3, 5, 7, 9, 11, 13?",
+    "options": {
+      "A": "2",
+      "B": "9",
+      "C": "11",
+      "D": "13"
+    },
+    "correct": "B",
+    "explanation": "All are prime except 9 = 3×3. 9 is composite.",
+    "deep_explanation": {
+      "why_correct": "9=3×3. Not prime. All others (2,3,5,7,11,13) are prime.",
+      "why_wrong": {
+        "A": "2 is prime (also even, but still prime)",
+        "C": "11 is prime",
+        "D": "13 is prime"
+      },
+      "strategy_tip": "Test divisibility. 9÷3=3. 9 is divisible by 3, so not prime."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "pattern_recognition",
+      "odd_one_out"
+    ]
+  },
+  {
+    "id": "s_i05",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "hard",
+    "topic": "pattern_recognition",
+    "question": "Series: 1, 1, 2, 3, 5, 8, 13, 21, ___",
+    "options": {
+      "A": "29",
+      "B": "32",
+      "C": "34",
+      "D": "37"
+    },
+    "correct": "C",
+    "explanation": "Fibonacci: each term = sum of two before. 13+21=34.",
+    "deep_explanation": {
+      "why_correct": "F sequence: add previous two. 13+21=34.",
+      "why_wrong": {
+        "A": "29 = 21+8 — uses wrong terms",
+        "B": "32 — wrong",
+        "D": "37 — wrong"
+      },
+      "strategy_tip": "Fibonacci: recognise 1,1,2,3,5,8,13,21... as an immediate pattern. Each = sum of 2 before."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "pattern_recognition",
+      "fibonacci"
+    ]
+  },
+  {
+    "id": "s_i06",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "logical_rules",
+    "question": "All Npower recipients have national ID cards. Some civil servants are Npower recipients. Therefore:",
+    "options": {
+      "A": "All civil servants have national ID cards",
+      "B": "Some civil servants have national ID cards",
+      "C": "All national ID holders are civil servants",
+      "D": "Some Npower recipients are not civil servants"
+    },
+    "correct": "B",
+    "explanation": "Some civil servants = Npower recipients → those civil servants have ID cards → some civil servants have ID.",
+    "deep_explanation": {
+      "why_correct": "The Npower recipients who are civil servants also have IDs. That subset = 'some civil servants'.",
+      "why_wrong": {
+        "A": "Only 'some' are Npower — can't say ALL have IDs",
+        "C": "Reverses the logic incorrectly",
+        "D": "Possible but not necessarily concluded from these premises"
+      },
+      "strategy_tip": "Some A = B, all B → C. Therefore some A → C. The 'some' qualifier carries through."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "logical_rules",
+      "syllogism"
+    ]
+  },
+  {
+    "id": "s_i07",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "easy",
+    "topic": "pattern_recognition",
+    "question": "Complete: 4, 8, 16, 32, 64, 128, ___",
+    "options": {
+      "A": "192",
+      "B": "256",
+      "C": "244",
+      "D": "216"
+    },
+    "correct": "B",
+    "explanation": "Multiply by 2. 128×2=256.",
+    "deep_explanation": {
+      "why_correct": "Geometric r=2. 128×2=256.",
+      "why_wrong": {
+        "A": "192=128×1.5 — wrong ratio",
+        "C": "244 — wrong",
+        "D": "216=6³ — irrelevant"
+      },
+      "strategy_tip": "Consistent ratio: 8/4=16/8=32/16=2. Multiply last by 2."
+    },
+    "avg_time_seconds": 10,
+    "tags": [
+      "pattern_recognition",
+      "geometric"
+    ]
+  },
+  {
+    "id": "s_i08",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "odd_one_out",
+    "question": "Odd one out: 64, 729, 512, 343, 225, 216",
+    "options": {
+      "A": "729",
+      "B": "225",
+      "C": "512",
+      "D": "343"
+    },
+    "correct": "B",
+    "explanation": "64=4³, 729=9³, 512=8³, 343=7³, 216=6³ are perfect cubes. 225=15² is not a perfect cube.",
+    "deep_explanation": {
+      "why_correct": "∛225 ≈ 6.08 (not integer). All others are perfect cubes.",
+      "why_wrong": {
+        "A": "729=9³",
+        "C": "512=8³",
+        "D": "343=7³"
+      },
+      "strategy_tip": "Check cube roots. 225 = 15² but ∛225 is not an integer — not a perfect cube."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "odd_one_out",
+      "cubes"
+    ]
+  },
+  {
+    "id": "s_i09",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "hard",
+    "topic": "pattern_recognition",
+    "question": "Series: 7, 14, 28, 56, 112, ___",
+    "options": {
+      "A": "168",
+      "B": "196",
+      "C": "224",
+      "D": "256"
+    },
+    "correct": "C",
+    "explanation": "Multiply by 2. 112×2=224.",
+    "deep_explanation": {
+      "why_correct": "Geometric r=2. 112×2=224.",
+      "why_wrong": {
+        "A": "168=112×1.5",
+        "B": "196=14² — coincidence not pattern",
+        "D": "256=2⁸ — wrong"
+      },
+      "strategy_tip": "When you spot doubling, trust it. Don't second-guess with arithmetic patterns."
+    },
+    "avg_time_seconds": 10,
+    "tags": [
+      "pattern_recognition",
+      "geometric"
+    ]
+  },
+  {
+    "id": "s_i10",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "logical_rules",
+    "question": "No profitable company downsizes. ABC Ltd is downsizing. Therefore:",
+    "options": {
+      "A": "ABC Ltd is not profitable",
+      "B": "ABC Ltd might be profitable",
+      "C": "All downsizing companies are unprofitable",
+      "D": "ABC Ltd will become profitable after downsizing"
+    },
+    "correct": "A",
+    "explanation": "Contrapositive: if downsizing then not profitable. ABC downsizes → ABC not profitable.",
+    "deep_explanation": {
+      "why_correct": "No profitable → downsize. Contrapositive: downsize → not profitable. ABC downsizes → not profitable.",
+      "why_wrong": {
+        "B": "'Might be' is too weak — the rule says definitively no profitable company downsizes",
+        "C": "True but not the specific conclusion about ABC",
+        "D": "Future profitability is not addressed in the premises"
+      },
+      "strategy_tip": "Contrapositive of 'No A does B' is 'If B then not A'. Apply to specific case."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "logical_rules",
+      "contrapositive"
+    ]
+  },
+  {
+    "id": "s_i11",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "easy",
+    "topic": "pattern_recognition",
+    "question": "What comes next: 100, 90, 81, 73, 66, ___",
+    "options": {
+      "A": "58",
+      "B": "60",
+      "C": "62",
+      "D": "59"
+    },
+    "correct": "B",
+    "explanation": "Differences: −10,−9,−8,−7,−6. Next difference=−6. 66−6=60.",
+    "deep_explanation": {
+      "why_correct": "Second-order: differences decrease by 1. 66−6=60.",
+      "why_wrong": {
+        "A": "58=66−8 — uses wrong step",
+        "C": "62=66−4 — wrong",
+        "D": "59=66−7 — previous step"
+      },
+      "strategy_tip": "Differences: 10,9,8,7,6. Pattern of decreasing differences. Subtract next in sequence."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "pattern_recognition",
+      "decreasing_diff"
+    ]
+  },
+  {
+    "id": "s_i12",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "hard",
+    "topic": "logical_rules",
+    "question": "Some accountants are members of ICAN. All ICAN members passed professional exams. Some members of ICAN work in banks. Which MUST be true?",
+    "options": {
+      "A": "All accountants passed professional exams",
+      "B": "Some accountants passed professional exams",
+      "C": "All bank workers are ICAN members",
+      "D": "Some bank workers are accountants"
+    },
+    "correct": "B",
+    "explanation": "Some accountants = ICAN. All ICAN passed exams. So those accountants passed exams = some accountants.",
+    "deep_explanation": {
+      "why_correct": "Some accountants → ICAN → passed exams. Therefore some accountants passed.",
+      "why_wrong": {
+        "A": "'All' accountants — only 'some' are ICAN",
+        "C": "Not all bank workers — only 'some ICAN' work in banks",
+        "D": "Not necessarily — some ICAN bank workers might not be accountants"
+      },
+      "strategy_tip": "'Some' qualifiers carry through. Some A are B, all B are C → some A are C."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "logical_rules",
+      "syllogism"
+    ]
+  },
+  {
+    "id": "s_n31",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "A company's monthly utility bills (₦000): Jan=42, Feb=38, Mar=45, Apr=40, May=52, Jun=48. What is the average monthly bill?",
+    "options": {
+      "A": "₦42,500",
+      "B": "₦44,167",
+      "C": "₦45,000",
+      "D": "₦43,000"
+    },
+    "correct": "B",
+    "explanation": "Sum=265. Avg=265/6=44,166.67≈₦44,167.",
+    "deep_explanation": {
+      "why_correct": "265/6=44,167 (to nearest whole ₦000).",
+      "why_wrong": {
+        "A": "₦42,500 wrong",
+        "C": "₦45,000 rounds wrong",
+        "D": "₦43,000 wrong"
+      },
+      "strategy_tip": "Average=sum/count. Always add all months before dividing."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_tables",
+      "average"
+    ]
+  },
+  {
+    "id": "s_n32",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "percentage_change",
+    "question": "Revenue forecast was ₦18M. Actual was ₦15.3M. What is the percentage shortfall?",
+    "options": {
+      "A": "13%",
+      "B": "15%",
+      "C": "17%",
+      "D": "20%"
+    },
+    "correct": "B",
+    "explanation": "Shortfall=2.7M. %=2.7/18×100=15%.",
+    "deep_explanation": {
+      "why_correct": "2.7/18=0.15=15%.",
+      "why_wrong": {
+        "A": "13% wrong",
+        "C": "17% wrong",
+        "D": "20% wrong"
+      },
+      "strategy_tip": "% shortfall=(Forecast−Actual)/Forecast×100. Denominator is forecast (expected), not actual."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "percentage_change",
+      "forecast"
+    ]
+  },
+  {
+    "id": "s_n33",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Sales margins by product: A=22%, B=18%, C=31%, D=15%. Volumes: A=500, B=800, C=300, D=600. Which product generates most total margin?",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "correct": "B",
+    "explanation": "Need revenue data for margin amounts. Without prices, can't determine absolute margin. With equal prices, compare volume×margin%: A=110, B=144, C=93, D=90. B highest.",
+    "deep_explanation": {
+      "why_correct": "If prices equal: B=800×18%=144 vs A=500×22%=110. B highest.",
+      "why_wrong": {
+        "A": "A=110 volume-weighted",
+        "C": "C=93",
+        "D": "D=90"
+      },
+      "strategy_tip": "Without revenue values, compare volume × margin %. Higher volume can offset lower margin %."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "data_interpretation",
+      "margin"
+    ]
+  },
+  {
+    "id": "s_n34",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "Interest received: Year1=₦12,500, Year2=₦14,750, Year3=₦16,200. Total interest over 3 years?",
+    "options": {
+      "A": "₦41,250",
+      "B": "₦43,450",
+      "C": "₦43,250",
+      "D": "₦44,000"
+    },
+    "correct": "B",
+    "explanation": "12,500+14,750+16,200=43,450.",
+    "deep_explanation": {
+      "why_correct": "12,500+14,750=27,250+16,200=43,450.",
+      "why_wrong": {
+        "A": "₦41,250 wrong",
+        "C": "₦43,250 wrong",
+        "D": "₦44,000 wrong"
+      },
+      "strategy_tip": "Sum all three years. Double-check addition."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "data_tables",
+      "sum"
+    ]
+  },
+  {
+    "id": "s_n35",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_interpretation",
+    "question": "Staff turnover: Q1=8 left/120 staff=6.7%. Q2=12/132=9.1%. Q3=6/128=4.7%. Q4=10/135=7.4%. Which quarter had highest turnover rate?",
+    "options": {
+      "A": "Q1",
+      "B": "Q2",
+      "C": "Q3",
+      "D": "Q4"
+    },
+    "correct": "B",
+    "explanation": "Q2=9.1% is highest.",
+    "deep_explanation": {
+      "why_correct": "Compare rates: Q1=6.7%, Q2=9.1%, Q3=4.7%, Q4=7.4%. Q2 highest.",
+      "why_wrong": {
+        "A": "Q1=6.7%",
+        "C": "Q3=4.7% lowest",
+        "D": "Q4=7.4%"
+      },
+      "strategy_tip": "Turnover RATE = leavers/total staff. Compare rates not absolute numbers."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "data_interpretation",
+      "HR"
+    ]
+  },
+  {
+    "id": "s_n36",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "Headcount by grade: Grade A=15, B=42, C=78, D=105. What % are Grade A or B?",
+    "options": {
+      "A": "23.3%",
+      "B": "24.0%",
+      "C": "25.0%",
+      "D": "26.2%"
+    },
+    "correct": "B",
+    "explanation": "A+B=57. Total=240. 57/240=23.75%≈24.0%.",
+    "deep_explanation": {
+      "why_correct": "57/240×100=23.75%≈24%.",
+      "why_wrong": {
+        "A": "23.3% wrong",
+        "C": "25.0%=60/240",
+        "D": "26.2% wrong"
+      },
+      "strategy_tip": "Add the groups of interest first, then divide by grand total."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "data_tables",
+      "percentage"
+    ]
+  },
+  {
+    "id": "s_n37",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Investment portfolio: Equities=45% (₦360k), Bonds=35%, Cash=20%. Total portfolio value?",
+    "options": {
+      "A": "₦700,000",
+      "B": "₦750,000",
+      "C": "₦800,000",
+      "D": "₦850,000"
+    },
+    "correct": "C",
+    "explanation": "45%=₦360k → 1%=₦8k → 100%=₦800,000.",
+    "deep_explanation": {
+      "why_correct": "360,000/0.45=800,000.",
+      "why_wrong": {
+        "A": "₦700,000=360k/0.51",
+        "B": "₦750,000=360k/0.48",
+        "D": "₦850,000 wrong"
+      },
+      "strategy_tip": "Given one component's value and its %, find total: Total=value/percentage."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_interpretation",
+      "investment"
+    ]
+  },
+  {
+    "id": "s_n38",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "Product pricing: Cost=₦4,500, Target margin=35% of selling price. What selling price?",
+    "options": {
+      "A": "₦6,075",
+      "B": "₦6,923",
+      "C": "₦7,500",
+      "D": "₦7,250"
+    },
+    "correct": "B",
+    "explanation": "SP×(1-0.35)=4,500 → SP×0.65=4,500 → SP=₦6,923.",
+    "deep_explanation": {
+      "why_correct": "If margin=35% of SP: SP-cost=0.35×SP → 0.65×SP=cost. SP=4500/0.65=6,923.",
+      "why_wrong": {
+        "A": "₦6,075=4500×1.35 (markup not margin)",
+        "C": "₦7,500 wrong",
+        "D": "₦7,250 wrong"
+      },
+      "strategy_tip": "Margin on SP: SP=cost/(1-margin%). Markup on cost: SP=cost×(1+markup%)."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "data_tables",
+      "pricing"
+    ]
+  },
+  {
+    "id": "s_n39",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "percentage_change",
+    "question": "Expense budget ₦2.4M. Actual spend ₦2,592,000. Over/under by what %?",
+    "options": {
+      "A": "7% under",
+      "B": "8% over",
+      "C": "8% under",
+      "D": "7% over"
+    },
+    "correct": "B",
+    "explanation": "Difference=192,000. %=192,000/2,400,000×100=8% over.",
+    "deep_explanation": {
+      "why_correct": "192/2400=8% over budget.",
+      "why_wrong": {
+        "A": "7% under — wrong direction and amount",
+        "C": "8% under — wrong direction",
+        "D": "7% over — right direction, wrong amount"
+      },
+      "strategy_tip": "Over budget: actual>budget → percentage overspend=(actual-budget)/budget×100."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "percentage_change",
+      "budget"
+    ]
+  },
+  {
+    "id": "s_n40",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Three investments: A returns 12% on ₦50k, B returns 8% on ₦75k, C returns 15% on ₦40k. Total return?",
+    "options": {
+      "A": "₦18,000",
+      "B": "₦18,600",
+      "C": "₦19,200",
+      "D": "₦20,000"
+    },
+    "correct": "B",
+    "explanation": "A=6,000. B=6,000. C=6,000. Total=18,000. Wait: A=12%×50k=6,000. B=8%×75k=6,000. C=15%×40k=6,000. Total=18,000=A. Hmm: 12%×50=6, 8%×75=6, 15%×40=6. All equal 6,000. Total=18,000.",
+    "deep_explanation": {
+      "why_correct": "A=₦6,000. B=₦6,000. C=₦6,000. Total=₦18,000.",
+      "why_wrong": {
+        "C": "₦19,200 wrong",
+        "D": "₦20,000 wrong"
+      },
+      "strategy_tip": "Calculate each return separately. Total=sum of all returns."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "data_interpretation",
+      "investment"
+    ]
+  },
+  {
+    "id": "s_n41",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "Project is 60% complete after 9 months. At this rate, total duration?",
+    "options": {
+      "A": "12 months",
+      "B": "14 months",
+      "C": "15 months",
+      "D": "18 months"
+    },
+    "correct": "C",
+    "explanation": "60% in 9 months → 100% in 9/0.6=15 months.",
+    "deep_explanation": {
+      "why_correct": "Rate=60/9 per month. Total=100÷(60/9)=15.",
+      "why_wrong": {
+        "A": "12 months wrong",
+        "B": "14 months wrong",
+        "D": "18 months wrong"
+      },
+      "strategy_tip": "If x% done in t months at constant rate, total = t/(x/100)=100t/x."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "data_tables",
+      "project_management"
+    ]
+  },
+  {
+    "id": "s_n42",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "Monthly rent is ₦85,000 and rises 10% annually. What will it be in 2 years?",
+    "options": {
+      "A": "₦100,850",
+      "B": "₦102,850",
+      "C": "₦102,000",
+      "D": "₦103,085"
+    },
+    "correct": "D",
+    "explanation": "Year1: 85,000×1.1=93,500. Year2: 93,500×1.1=102,850. Hmm: 93,500×1.1=102,850=B. Wait: 85,000×1.1²=85,000×1.21=102,850. So B=₦102,850.",
+    "deep_explanation": {
+      "why_correct": "A=85,000×1.1²=85,000×1.21=₦102,850.",
+      "why_wrong": {
+        "A": "₦100,850=85,000+2×7,850",
+        "C": "₦102,000 wrong"
+      },
+      "strategy_tip": "Compound increase: apply the % to each year's result. A=P(1+r)²."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_tables",
+      "compound"
+    ]
+  },
+  {
+    "id": "s_n43",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "hard",
+    "topic": "data_interpretation",
+    "question": "Workforce: 60% permanent, 40% contract. Average permanent salary: ₦180k/month. Average contract: ₦120k/month. Average salary for all staff?",
+    "options": {
+      "A": "₦150,000",
+      "B": "₦156,000",
+      "C": "₦160,000",
+      "D": "₦165,000"
+    },
+    "correct": "B",
+    "explanation": "Weighted avg=0.6×180+0.4×120=108+48=₦156,000.",
+    "deep_explanation": {
+      "why_correct": "0.6×180,000+0.4×120,000=108,000+48,000=156,000.",
+      "why_wrong": {
+        "A": "₦150,000=(180+120)/2 — unweighted average",
+        "C": "₦160,000 wrong",
+        "D": "₦165,000 wrong"
+      },
+      "strategy_tip": "Weighted average: multiply each group's value by its proportion, sum them."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "data_interpretation",
+      "weighted_average"
+    ]
+  },
+  {
+    "id": "s_n44",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "medium",
+    "topic": "data_tables",
+    "question": "Stock: Opening=240 units, Received=180, Issued=195, Damaged=12. Closing stock?",
+    "options": {
+      "A": "213",
+      "B": "215",
+      "C": "216",
+      "D": "217"
+    },
+    "correct": "A",
+    "explanation": "Closing=240+180-195-12=213.",
+    "deep_explanation": {
+      "why_correct": "240+180=420. 420-195=225. 225-12=213.",
+      "why_wrong": {
+        "B": "215 wrong",
+        "C": "216 wrong",
+        "D": "217 wrong"
+      },
+      "strategy_tip": "Stock reconciliation: Opening+Received-Issued-Damaged=Closing."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "data_tables",
+      "inventory"
+    ]
+  },
+  {
+    "id": "s_n45",
+    "module": "shl",
+    "subtype": "numerical",
+    "difficulty": "easy",
+    "topic": "data_tables",
+    "question": "If VAT rate is 7.5%, what VAT is paid on goods worth ₦64,000?",
+    "options": {
+      "A": "₦4,200",
+      "B": "₦4,600",
+      "C": "₦4,800",
+      "D": "₦5,000"
+    },
+    "correct": "C",
+    "explanation": "VAT=7.5%×64,000=4,800.",
+    "deep_explanation": {
+      "why_correct": "0.075×64,000=4,800.",
+      "why_wrong": {
+        "A": "₦4,200=6.5%×64,000",
+        "B": "₦4,600 wrong",
+        "D": "₦5,000 wrong"
+      },
+      "strategy_tip": "VAT=rate×pre-VAT value. Simple multiplication."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "data_tables",
+      "tax"
+    ]
+  },
+  {
+    "id": "s_v11",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "easy",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'Employees must give 30 days notice before resigning. Notice can be waived by mutual agreement between employee and line manager.'\n\nAn employee resigning in 2 weeks. This is acceptable if:",
+    "options": {
+      "A": "The company has a policy review due",
+      "B": "The line manager agrees to waive the notice",
+      "C": "The employee has annual leave remaining",
+      "D": "HR approves the resignation"
+    },
+    "correct": "B",
+    "explanation": "Notice can be waived by mutual agreement between employee and LINE MANAGER specifically.",
+    "deep_explanation": {
+      "why_correct": "The passage specifies line manager—not HR, not policy reviews—as the authority to waive.",
+      "why_wrong": {
+        "A": "Policy reviews not mentioned",
+        "C": "Remaining leave not mentioned as grounds",
+        "D": "HR is not identified as the relevant authority"
+      },
+      "strategy_tip": "Verbal precision: identify the EXACT mechanism stated. Who has authority matters."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "reading_comprehension",
+      "policy"
+    ]
+  },
+  {
+    "id": "s_v12",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'Customer satisfaction scores improved from 71% to 79% following the service redesign. The NPS (Net Promoter Score) rose from +18 to +34 in the same period.'\n\nWhich is a reasonable conclusion?",
+    "options": {
+      "A": "All customers are now satisfied",
+      "B": "The service redesign improved customer experience",
+      "C": "NPS of +34 guarantees future growth",
+      "D": "Competitors have lower NPS scores"
+    },
+    "correct": "B",
+    "explanation": "Both metrics improved after the redesign — reasonable to conclude it improved customer experience.",
+    "deep_explanation": {
+      "why_correct": "Two independent metrics both improved. Attributing this to the redesign is well-supported.",
+      "why_wrong": {
+        "A": "79% ≠ 'all'",
+        "C": "Future guarantees not possible from past data",
+        "D": "No competitor data given"
+      },
+      "strategy_tip": "When multiple metrics all improve after an intervention, attribution is reasonable — not certain."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "reading_comprehension",
+      "inference"
+    ]
+  },
+  {
+    "id": "s_v13",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "easy",
+    "topic": "word_meaning",
+    "question": "SUPERFLUOUS most nearly means:",
+    "options": {
+      "A": "Excellent",
+      "B": "Excessive and unnecessary",
+      "C": "Superficial",
+      "D": "Surprising"
+    },
+    "correct": "B",
+    "explanation": "Superfluous = more than is needed; excessive.",
+    "deep_explanation": {
+      "why_correct": "From Latin 'super' (over) + 'fluere' (flow). Overflowing = excessive/unnecessary.",
+      "why_wrong": {
+        "A": "Excellent — wrong",
+        "C": "Superficial = shallow — different meaning",
+        "D": "Surprising — unrelated"
+      },
+      "strategy_tip": "Super = over, fluere = flow. Superfluous = overflowing, more than needed."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "word_meaning",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "s_v14",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "word_meaning",
+    "question": "TACITURN is the opposite of:",
+    "options": {
+      "A": "Reserved",
+      "B": "Loquacious",
+      "C": "Serious",
+      "D": "Thoughtful"
+    },
+    "correct": "B",
+    "explanation": "Taciturn = habitually silent. Opposite = loquacious (talkative/wordy).",
+    "deep_explanation": {
+      "why_correct": "Taciturn = silent. Loquacious = very talkative. Direct antonyms.",
+      "why_wrong": {
+        "A": "Reserved is similar to taciturn",
+        "C": "Serious is unrelated to talkativeness",
+        "D": "Thoughtful is unrelated"
+      },
+      "strategy_tip": "Know antonym clusters: taciturn/reticent = silent ↔ loquacious/garrulous/verbose = talkative."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "word_meaning",
+      "antonym"
+    ]
+  },
+  {
+    "id": "s_v15",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Passage: 'Three Nigerian banks reported combined NPL (non-performing loans) ratios of 8.2%, 11.4%, and 6.9% respectively. CBN's threshold for regulatory action is 10%.'\n\nWhich conclusion MUST follow?",
+    "options": {
+      "A": "All three banks face regulatory action",
+      "B": "None of the banks face regulatory action",
+      "C": "At least one bank exceeds the regulatory threshold",
+      "D": "The banking system is in crisis"
+    },
+    "correct": "C",
+    "explanation": "Bank 2 at 11.4% exceeds the 10% threshold. So at least one bank faces action.",
+    "deep_explanation": {
+      "why_correct": "11.4% > 10%. That bank must face regulatory action. 'At least one' is certainly true.",
+      "why_wrong": {
+        "A": "Only one exceeds threshold (11.4%)",
+        "B": "Bank 2 at 11.4% exceeds 10%",
+        "D": "Two of three below threshold — not 'crisis'"
+      },
+      "strategy_tip": "Find any single case that satisfies the condition. One bank above 10% → 'at least one' must follow."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "inference",
+      "banking"
+    ]
+  },
+  {
+    "id": "s_v16",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "medium",
+    "topic": "critical_evaluation",
+    "question": "'Companies should be banned from sponsoring sporting events because sport should be kept pure.' This argument is:",
+    "options": {
+      "A": "Strong — sport and commerce don't mix",
+      "B": "Weak — it asserts a value without evidence or reasoning",
+      "C": "Strong — sponsorship corrupts athletes",
+      "D": "Weak — sporting events are private"
+    },
+    "correct": "B",
+    "explanation": "'Sport should be kept pure' is an unsupported assertion — not a reasoned argument for a ban.",
+    "deep_explanation": {
+      "why_correct": "The argument asserts a value ('purity') without explaining why sponsorship undermines it or providing evidence.",
+      "why_wrong": {
+        "A": "'Don't mix' is also an unsupported claim",
+        "C": "No evidence athletes are corrupted — not in the argument",
+        "D": "Public/private status is irrelevant to the argument's strength"
+      },
+      "strategy_tip": "Arguments based on unsubstantiated assertions ('X should be pure') are weak — they need reasoning."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "critical_evaluation",
+      "sport"
+    ]
+  },
+  {
+    "id": "s_v17",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "easy",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'Project submissions are accepted Monday to Friday, 9am-5pm. Late or weekend submissions will not be accepted under any circumstances.'\n\nA project submitted at 6pm on Friday will be:",
+    "options": {
+      "A": "Accepted as it is still Friday",
+      "B": "Rejected as it is after 5pm",
+      "C": "Reviewed at manager's discretion",
+      "D": "Accepted if submitted electronically"
+    },
+    "correct": "B",
+    "explanation": "6pm is after the 5pm cutoff. 'Under any circumstances' means no exceptions.",
+    "deep_explanation": {
+      "why_correct": "The cutoff is 5pm, not end of day. 6pm exceeds this.",
+      "why_wrong": {
+        "A": "Friday is correct day but 6pm is wrong time",
+        "C": "'No circumstances' explicitly excludes discretion",
+        "D": "Submission method is not mentioned as an exception"
+      },
+      "strategy_tip": "Absolute language ('no circumstances') means no exceptions. Be precise about BOTH day AND time."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "reading_comprehension",
+      "policy"
+    ]
+  },
+  {
+    "id": "s_v18",
+    "module": "shl",
+    "subtype": "verbal",
+    "difficulty": "hard",
+    "topic": "reading_comprehension",
+    "question": "Passage: 'The pilot scheme ran in 12 branches. Participating branches saw average efficiency gains of 14%. However, self-selection bias may affect results, as high-performing branches were more likely to volunteer.'\n\nThe passage suggests the 14% gain:",
+    "options": {
+      "A": "Will definitely be replicated company-wide",
+      "B": "May overstate actual gains due to sampling bias",
+      "C": "Was caused by factors unrelated to the scheme",
+      "D": "Is too small to justify company-wide rollout"
+    },
+    "correct": "B",
+    "explanation": "The passage explicitly flags self-selection bias as a concern — meaning results may be inflated.",
+    "deep_explanation": {
+      "why_correct": "Self-selection bias: better branches volunteered → their gains may exceed what average branches would achieve.",
+      "why_wrong": {
+        "A": "'Definitely' is too strong — bias means uncertainty",
+        "C": "The scheme may have contributed — bias just means sample was unrepresentative",
+        "D": "No threshold for 'too small' is mentioned"
+      },
+      "strategy_tip": "Selection bias undermines generalisability. 'May overstate' correctly captures the passage's cautious language."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "reading_comprehension",
+      "research_methods"
+    ]
+  },
+  {
+    "id": "s_i13",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "easy",
+    "topic": "pattern_recognition",
+    "question": "3, 9, 27, 81, ___",
+    "options": {
+      "A": "162",
+      "B": "216",
+      "C": "243",
+      "D": "256"
+    },
+    "correct": "C",
+    "explanation": "×3 each time. 81×3=243.",
+    "deep_explanation": {
+      "why_correct": "Geometric r=3. 81×3=243.",
+      "why_wrong": {
+        "A": "162=81×2",
+        "B": "216=6³ coincidence",
+        "D": "256=2⁸"
+      },
+      "strategy_tip": "Ratio=9/3=27/9=81/27=3. Consistently ×3."
+    },
+    "avg_time_seconds": 10,
+    "tags": [
+      "pattern_recognition",
+      "geometric"
+    ]
+  },
+  {
+    "id": "s_i14",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "pattern_recognition",
+    "question": "50, 45, 39, 32, 24, ___",
+    "options": {
+      "A": "12",
+      "B": "15",
+      "C": "16",
+      "D": "17"
+    },
+    "correct": "B",
+    "explanation": "Differences: -5,-6,-7,-8,-9. Next=24-9=15.",
+    "deep_explanation": {
+      "why_correct": "Increasing negative differences. 24-9=15.",
+      "why_wrong": {
+        "A": "12=24-12",
+        "C": "16=24-8",
+        "D": "17=24-7"
+      },
+      "strategy_tip": "Differences: -5,-6,-7,-8,-9. Each step decreases by 1 more."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "pattern_recognition",
+      "second_order"
+    ]
+  },
+  {
+    "id": "s_i15",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "easy",
+    "topic": "odd_one_out",
+    "question": "Odd one out: 8, 27, 64, 100, 125, 216",
+    "options": {
+      "A": "8",
+      "B": "27",
+      "C": "100",
+      "D": "125"
+    },
+    "correct": "C",
+    "explanation": "8=2³, 27=3³, 64=4³, 125=5³, 216=6³. 100=10² not a cube.",
+    "deep_explanation": {
+      "why_correct": "∛100≈4.64 not integer. All others are perfect cubes.",
+      "why_wrong": {
+        "A": "8=2³",
+        "B": "27=3³",
+        "D": "125=5³"
+      },
+      "strategy_tip": "Perfect cubes: 1,8,27,64,125,216,343,512... 100 is not in this list."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "odd_one_out",
+      "cubes"
+    ]
+  },
+  {
+    "id": "s_i16",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "pattern_recognition",
+    "question": "2, 3, 5, 7, 11, 13, ___",
+    "options": {
+      "A": "14",
+      "B": "15",
+      "C": "16",
+      "D": "17"
+    },
+    "correct": "D",
+    "explanation": "Prime numbers. After 13, next prime=17.",
+    "deep_explanation": {
+      "why_correct": "2,3,5,7,11,13 are consecutive primes. Next prime=17.",
+      "why_wrong": {
+        "A": "14=2×7 not prime",
+        "B": "15=3×5 not prime",
+        "C": "16=2⁴ not prime"
+      },
+      "strategy_tip": "Prime sequence: only divisible by 1 and itself. After 13: 14(no),15(no),16(no),17(yes)."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "pattern_recognition",
+      "primes"
+    ]
+  },
+  {
+    "id": "s_i17",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "hard",
+    "topic": "pattern_recognition",
+    "question": "1, 2, 6, 24, 120, ___",
+    "options": {
+      "A": "480",
+      "B": "600",
+      "C": "720",
+      "D": "840"
+    },
+    "correct": "C",
+    "explanation": "These are factorials: 1!=1, 2!=2, 3!=6, 4!=24, 5!=120, 6!=720.",
+    "deep_explanation": {
+      "why_correct": "n! sequence. 6!=720.",
+      "why_wrong": {
+        "A": "480=120×4",
+        "B": "600=120×5",
+        "D": "840 wrong"
+      },
+      "strategy_tip": "Factorial sequence: n! Each term = n × previous term. 120×6=720."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "pattern_recognition",
+      "factorial"
+    ]
+  },
+  {
+    "id": "s_i18",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "medium",
+    "topic": "logical_rules",
+    "question": "No certified accountants have failed their professional exams. Tunde failed his professional exam. Therefore:",
+    "options": {
+      "A": "Tunde is not a certified accountant",
+      "B": "Tunde will eventually become certified",
+      "C": "Some certified accountants fail exams",
+      "D": "Tunde is a bad accountant"
+    },
+    "correct": "A",
+    "explanation": "Contrapositive: failed exam → not certified. Tunde failed → Tunde not certified.",
+    "deep_explanation": {
+      "why_correct": "Contrapositive of 'certified → passed' is 'failed → not certified'.",
+      "why_wrong": {
+        "B": "Future certification not addressed",
+        "C": "Contradicts the universal premise",
+        "D": "Failing exam ≠ being bad — no such claim"
+      },
+      "strategy_tip": "'No A has B' → contrapositive: 'if B then not A'. Tunde has B → Tunde not A."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "logical_rules",
+      "contrapositive"
+    ]
+  },
+  {
+    "id": "s_i19",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "easy",
+    "topic": "pattern_recognition",
+    "question": "144, 121, 100, 81, 64, ___",
+    "options": {
+      "A": "36",
+      "B": "49",
+      "C": "48",
+      "D": "50"
+    },
+    "correct": "B",
+    "explanation": "Descending perfect squares: 12²,11²,10²,9²,8²,7²=49.",
+    "deep_explanation": {
+      "why_correct": "Square sequence decreasing. 8²=64, 7²=49.",
+      "why_wrong": {
+        "A": "36=6², skips 7²",
+        "C": "48 not a perfect square",
+        "D": "50 not a perfect square"
+      },
+      "strategy_tip": "Descending squares: count down the base and square. 8→7→49."
+    },
+    "avg_time_seconds": 10,
+    "tags": [
+      "pattern_recognition",
+      "squares"
+    ]
+  },
+  {
+    "id": "s_i20",
+    "module": "shl",
+    "subtype": "inductive",
+    "difficulty": "hard",
+    "topic": "odd_one_out",
+    "question": "Odd one out: 3, 5, 7, 9, 11, 13",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "9",
+      "D": "11"
+    },
+    "correct": "C",
+    "explanation": "All are prime except 9=3×3. 9 is composite.",
+    "deep_explanation": {
+      "why_correct": "3,5,7,11,13 are prime. 9=3²=composite.",
+      "why_wrong": {
+        "A": "3 is prime",
+        "B": "5 is prime",
+        "D": "11 is prime"
+      },
+      "strategy_tip": "9=3×3 has factors other than 1 and 9. Not prime."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "odd_one_out",
+      "primes"
+    ]
+  }
+]

@@ -1,0 +1,2097 @@
+[
+  {
+    "id": "wg_001",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "easy",
+    "topic": "inference",
+    "question": "Statement: 'All 120 candidates who sat the aptitude test this year received scores above 60%.'\n\nInference: Every candidate passed the test.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "C",
+    "explanation": "We know all scored above 60% but don't know the pass mark. If pass mark is 70%, some may have failed despite scoring above 60%.",
+    "deep_explanation": {
+      "why_correct": "The pass mark is unknown. 'Above 60%' does not tell us if that is sufficient to pass.",
+      "why_wrong": {
+        "A": "True requires certainty — we lack the pass threshold.",
+        "B": "Probably True assumes 60% is likely the pass mark, which is an assumption.",
+        "D": "Probably False — no evidence they failed.",
+        "E": "False — scores were above 60%, so passing is plausible."
+      },
+      "strategy_tip": "Watson-Glaser inference: only conclude what MUST follow. Missing information about the pass mark makes this Insufficient Data."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "inference",
+      "incomplete_data"
+    ]
+  },
+  {
+    "id": "wg_002",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "medium",
+    "topic": "inference",
+    "question": "Statement: 'Productivity in the Lagos office fell 18% after the relocation to a new building. The Abuja office, which did not relocate, saw productivity rise 5%.'\n\nInference: The relocation caused the Lagos productivity fall.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "B",
+    "explanation": "The correlation strongly suggests a link, but other factors (disruption, different leadership, season) could also contribute. Probably True, not certain.",
+    "deep_explanation": {
+      "why_correct": "The evidence is suggestive but not definitive. The comparison with Abuja adds weight but doesn't isolate relocation as the sole cause.",
+      "why_wrong": {
+        "A": "True — too certain. We cannot rule out confounding variables.",
+        "C": "We have more than insufficient data — the evidence strongly suggests a link.",
+        "D": "Probably False — the data actually supports a link.",
+        "E": "False — contradicts the evidence entirely."
+      },
+      "strategy_tip": "Correlation is Probably True when evidence strongly suggests but doesn't prove causation."
+    },
+    "avg_time_seconds": 55,
+    "tags": [
+      "inference",
+      "causation"
+    ]
+  },
+  {
+    "id": "wg_003",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Statement: 'None of the employees who were on the training programme in Q3 received a performance rating below 3/5 in Q4.'\n\nInference: The training programme improved employee performance.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "C",
+    "explanation": "We don't know Q3 ratings before training, or the ratings of employees NOT on the programme. Without a baseline comparison, causation cannot be established.",
+    "deep_explanation": {
+      "why_correct": "Without knowing: (1) what their ratings were BEFORE training, or (2) ratings of non-participants, we cannot determine if training improved anything.",
+      "why_wrong": {
+        "A": "True — too strong without baseline data.",
+        "B": "Probably True — also too strong without comparison data.",
+        "D": "Probably False — the data doesn't suggest a negative outcome.",
+        "E": "False — the data is consistent with improvement, even if not proven."
+      },
+      "strategy_tip": "Causal claims need: a before/after comparison OR a comparison group. Without either, the answer is Insufficient Data."
+    },
+    "avg_time_seconds": 65,
+    "tags": [
+      "inference",
+      "baseline_data"
+    ]
+  },
+  {
+    "id": "wg_004",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "easy",
+    "topic": "assumption",
+    "question": "Statement: 'We should hire more customer service staff to reduce response times.'\n\nAssumption: Hiring more staff will reduce response times.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The recommendation only makes sense if the hiring will achieve the stated outcome. This effectiveness assumption is unstated but essential.",
+    "deep_explanation": {
+      "why_correct": "The argument collapses without this assumption. Why hire more staff if it won't reduce response times?",
+      "why_wrong": {
+        "B": "If this assumption weren't made, the recommendation would be incoherent."
+      },
+      "strategy_tip": "An assumption is made when the conclusion requires it — even if unstated. Ask: 'Would this still make sense if the assumption were false?'"
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "assumption",
+      "bridge"
+    ]
+  },
+  {
+    "id": "wg_005",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "medium",
+    "topic": "assumption",
+    "question": "Statement: 'Since Taiwo is the most experienced candidate, she should get the promotion.'\n\nAssumption: Experience is the most important criterion for this promotion.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The argument links experience directly to the promotion decision, implicitly treating experience as the deciding or most important factor.",
+    "deep_explanation": {
+      "why_correct": "Without assuming experience is the key criterion, 'most experienced → should be promoted' has no logical foundation.",
+      "why_wrong": {
+        "B": "If other criteria (leadership, vision, qualifications) mattered more, this argument wouldn't support the conclusion."
+      },
+      "strategy_tip": "When a single attribute is used as the sole reason for a conclusion, the unstated assumption is that this attribute is sufficient or dominant."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "assumption",
+      "criterion"
+    ]
+  },
+  {
+    "id": "wg_006",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "hard",
+    "topic": "assumption",
+    "question": "Statement: 'We must advertise on social media to attract younger customers.'\n\nAssumption: Social media advertising reaches younger customers effectively.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The strategy only makes sense if social media actually reaches the target demographic effectively.",
+    "deep_explanation": {
+      "why_correct": "The recommendation (advertise on social media) is linked to the goal (attract younger customers) through the assumption that social media achieves this.",
+      "why_wrong": {
+        "B": "Without this assumption, advertising on social media has no connection to attracting younger customers."
+      },
+      "strategy_tip": "Every 'means to an end' argument assumes the means will actually achieve the end. This is always an unstated but necessary assumption."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "assumption",
+      "strategy"
+    ]
+  },
+  {
+    "id": "wg_007",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "medium",
+    "topic": "assumption",
+    "question": "Statement: 'Children in rural areas perform worse academically because they lack access to technology.'\n\nAssumption: Technology access is a significant driver of academic performance.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The causal claim (lack of tech → worse performance) requires assuming technology meaningfully impacts academic outcomes.",
+    "deep_explanation": {
+      "why_correct": "If technology access didn't significantly affect performance, this causal explanation would be invalid.",
+      "why_wrong": {
+        "B": "The entire argument is built on the technology-performance link."
+      },
+      "strategy_tip": "Causal explanations always assume the proposed cause matters. That's the core unstated assumption."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "assumption",
+      "causal"
+    ]
+  },
+  {
+    "id": "wg_008",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "easy",
+    "topic": "deduction",
+    "question": "Premises: 'All GreenTech employees have engineering degrees. Kemi is a GreenTech employee.'\n\nConclusion: Kemi has an engineering degree.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Universal statement + specific membership = certain conclusion. Kemi is a GreenTech employee → Kemi has an engineering degree.",
+    "deep_explanation": {
+      "why_correct": "All A → B. Kemi is A. Therefore Kemi is B. This is a valid syllogism.",
+      "why_wrong": {
+        "B": "The conclusion follows with certainty from the two premises."
+      },
+      "strategy_tip": "If ALL members of a group have a property, and X is a member, then X definitely has that property."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "deduction",
+      "syllogism"
+    ]
+  },
+  {
+    "id": "wg_009",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "medium",
+    "topic": "deduction",
+    "question": "Premises: 'No fraudulent transaction goes undetected. Some transactions by employees in branch X were fraudulent.'\n\nConclusion: Some transactions by employees in branch X were detected.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "All fraudulent transactions are detected (premise 1). Some branch X transactions are fraudulent (premise 2). Therefore some branch X transactions were detected.",
+    "deep_explanation": {
+      "why_correct": "P1: Fraudulent → Detected. P2: Some Branch X = Fraudulent. Conclusion: Some Branch X = Detected. Valid.",
+      "why_wrong": {
+        "B": "The logic chain is airtight — conclusion must follow."
+      },
+      "strategy_tip": "Use Venn diagrams mentally. Branch X ∩ Fraudulent ≠ ∅ → those transactions are also in the 'Detected' set."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "deduction",
+      "syllogism"
+    ]
+  },
+  {
+    "id": "wg_010",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "hard",
+    "topic": "deduction",
+    "question": "Premises: 'Only qualified accountants may sign off financial reports. Some project managers are qualified accountants.'\n\nConclusion: Some project managers may sign off financial reports.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Sign-off privilege belongs to qualified accountants. Some PMs are qualified accountants. Therefore those PMs may sign off reports.",
+    "deep_explanation": {
+      "why_correct": "P1: Qualified accountant → may sign off. P2: Some PM = qualified accountant. Conclusion: Some PM → may sign off. Valid.",
+      "why_wrong": {
+        "B": "The subset of PMs who are qualified accountants inherits the sign-off right."
+      },
+      "strategy_tip": "'Only X can do Y' means qualified accountants have the exclusive right. Any PM who qualifies as an accountant inherits that right."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "deduction",
+      "only_if"
+    ]
+  },
+  {
+    "id": "wg_011",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "medium",
+    "topic": "deduction",
+    "question": "Premises: 'All efficient processes save time. Some digital processes are not efficient.'\n\nConclusion: Some digital processes do not save time.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Efficient → saves time (P1). Some digital = not efficient → by contrapositive, not saving time. Conclusion valid.",
+    "deep_explanation": {
+      "why_correct": "Contrapositive of P1: 'not saves time → not efficient'. So 'not efficient → not saves time'. Some digital = not efficient → those don't save time.",
+      "why_wrong": {
+        "B": "The chain holds via contrapositive reasoning."
+      },
+      "strategy_tip": "Contrapositive: 'If A then B' is equivalent to 'If not B then not A'. Use this to extend the logic chain."
+    },
+    "avg_time_seconds": 50,
+    "tags": [
+      "deduction",
+      "contrapositive"
+    ]
+  },
+  {
+    "id": "wg_012",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "medium",
+    "topic": "interpretation",
+    "question": "Data: 'A survey of 600 employees found that 78% prefer flexible working hours. Of those, 92% say it improves their work-life balance.'\n\nConclusion: More than half of all surveyed employees believe flexible hours improve work-life balance.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "78% prefer flex hours. Of those, 92% say it helps work-life balance. 78% × 92% = 71.76% of all employees. More than half.",
+    "deep_explanation": {
+      "why_correct": "71.76% of 600 > 50%. Conclusion is directly supported by the data.",
+      "why_wrong": {
+        "B": "The calculation clearly shows the conclusion holds."
+      },
+      "strategy_tip": "Chain percentages: multiply them. 78% × 92% = 71.8%. Is 71.8% > 50%? Yes. Conclusion follows."
+    },
+    "avg_time_seconds": 50,
+    "tags": [
+      "interpretation",
+      "chained_percentages"
+    ]
+  },
+  {
+    "id": "wg_013",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "hard",
+    "topic": "interpretation",
+    "question": "Data: 'Average test score rose from 61% to 67% after a 6-week preparation programme. The control group with no preparation averaged 62% at the same time.'\n\nConclusion: The preparation programme caused the improvement in test scores.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "B",
+    "explanation": "The control group also rose slightly (assumed 62% vs 61% baseline is similar). Other factors may explain the rise. Causation is not established.",
+    "deep_explanation": {
+      "why_correct": "The control group's 62% is close to the trained group's 67%. Other factors — test difficulty change, time of year — could explain the gap.",
+      "why_wrong": {
+        "A": "We cannot conclude causation without ruling out confounds. The gap (67% vs 62%) is suggestive but not conclusive."
+      },
+      "strategy_tip": "Interpretation: correlation/association ≠ causation. Conclusions about cause require controlled conditions and ruling out alternatives."
+    },
+    "avg_time_seconds": 60,
+    "tags": [
+      "interpretation",
+      "causation",
+      "control_group"
+    ]
+  },
+  {
+    "id": "wg_014",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "medium",
+    "topic": "interpretation",
+    "question": "Data: 'Of the 200 employees promoted last year, 160 had completed the leadership development programme.'\n\nConclusion: Completing the leadership programme increases the chance of promotion.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "B",
+    "explanation": "We don't know the total number who completed the programme. If 1,000 completed it and only 160 got promoted, the programme may have little effect.",
+    "deep_explanation": {
+      "why_correct": "Without knowing the denominator (total programme completers and total employees), the 160/200 figure tells us only about the promoted group, not about the probability of promotion.",
+      "why_wrong": {
+        "A": "160 of 200 promoted does NOT mean the programme causes promotion — we need to know the base rate."
+      },
+      "strategy_tip": "Beware of base rate neglect. 'Most promoted people did X' does not mean 'doing X leads to promotion'."
+    },
+    "avg_time_seconds": 55,
+    "tags": [
+      "interpretation",
+      "base_rate"
+    ]
+  },
+  {
+    "id": "wg_015",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "easy",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should companies in Nigeria be legally required to provide 6 months of paid maternity leave?\n\nArgument: 'Yes, because it protects the health of mothers and babies during a critical developmental period.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "A",
+    "explanation": "The argument is directly relevant to the issue, provides a logical reason (health protection), and is based on a verifiable concern.",
+    "deep_explanation": {
+      "why_correct": "Relevant: yes (about maternity leave). Logical reason: health of mother and baby is a clear, defensible rationale. Not emotional or anecdotal.",
+      "why_wrong": {
+        "B": "The argument meets all criteria for strength: relevance, logic, evidence-backed concern."
+      },
+      "strategy_tip": "Strong arguments: relevant to the issue + logical rationale + not purely emotional or anecdotal."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "argument_evaluation",
+      "strong"
+    ]
+  },
+  {
+    "id": "wg_016",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "medium",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should Nigeria ban the import of luxury goods to protect local manufacturing?\n\nArgument: 'No, because my neighbour's imported car broke down last week, showing imports are unreliable.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "B",
+    "explanation": "This is a classic anecdotal argument — one personal example used to make a sweeping policy claim. Not logically valid.",
+    "deep_explanation": {
+      "why_correct": "One anecdote proves nothing about ALL imports or the wisdom of a trade ban. Weak because: anecdotal, irrelevant to manufacturing protection, not logical.",
+      "why_wrong": {
+        "A": "The argument has no policy-level evidence, uses personal experience to oppose national policy."
+      },
+      "strategy_tip": "Anecdotal arguments (my uncle, my neighbour, one case) are always weak in Watson-Glaser. Policy questions need systemic evidence."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "argument_evaluation",
+      "anecdotal"
+    ]
+  },
+  {
+    "id": "wg_017",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "hard",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should aptitude tests be made mandatory for all senior civil service promotions?\n\nArgument: 'Yes, because objective assessment reduces bias in promotion decisions and ensures merit-based advancement.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "A",
+    "explanation": "The argument is directly relevant, provides two logical reasons (bias reduction and merit), and addresses the core purpose of fair promotions.",
+    "deep_explanation": {
+      "why_correct": "Relevant: addresses the exact issue. Logical: bias reduction and merit are substantive, defensible rationales. Not emotional or anecdotal.",
+      "why_wrong": {
+        "B": "This is a well-constructed argument with clear, relevant reasoning."
+      },
+      "strategy_tip": "Multiple logical reasons make an argument stronger. 'Reduces bias AND ensures merit' = two reinforcing reasons."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "argument_evaluation",
+      "strong",
+      "policy"
+    ]
+  },
+  {
+    "id": "wg_018",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "medium",
+    "topic": "inference",
+    "question": "Statement: 'The city's unemployment rate fell from 11% to 8% in 12 months. During the same period, the city opened 3 new industrial parks.'\n\nInference: The industrial parks created jobs that reduced unemployment.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "B",
+    "explanation": "The timing strongly suggests a link. Industrial parks typically create employment. But other factors (economic growth, emigration reduction) could also explain it.",
+    "deep_explanation": {
+      "why_correct": "The temporal correlation is meaningful and the mechanism (parks create jobs) is plausible. Probably True is appropriate.",
+      "why_wrong": {
+        "A": "True requires certainty — we can't rule out other factors.",
+        "C": "We have suggestive data, not zero information.",
+        "D": "The evidence actually supports the link.",
+        "E": "Contradicts the available evidence."
+      },
+      "strategy_tip": "When timing and mechanism are both plausible, choose Probably True. Only choose True when causation is explicit."
+    },
+    "avg_time_seconds": 55,
+    "tags": [
+      "inference",
+      "correlation"
+    ]
+  },
+  {
+    "id": "wg_019",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "hard",
+    "topic": "assumption",
+    "question": "Statement: 'We should expand our operations to the northern states to increase revenue.'\n\nAssumption: The northern states offer conditions that would support profitable operations.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The expansion recommendation only makes sense if the north can actually support profitable operations. This is assumed, not stated.",
+    "deep_explanation": {
+      "why_correct": "Expanding to unprofitable territory would not increase revenue. The assumption that conditions are favourable is essential.",
+      "why_wrong": {
+        "B": "If northern conditions were unfavourable, the expansion recommendation makes no sense."
+      },
+      "strategy_tip": "Geographic expansion arguments always assume the new location has viable market conditions. It's never explicitly stated."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "assumption",
+      "expansion"
+    ]
+  },
+  {
+    "id": "wg_020",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "easy",
+    "topic": "deduction",
+    "question": "Premises: 'No department with budget deficit can hire new staff. The marketing department has a budget deficit.'\n\nConclusion: The marketing department cannot hire new staff.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "P1: Deficit → cannot hire. P2: Marketing = Deficit. Conclusion: Marketing cannot hire. Valid modus ponens.",
+    "deep_explanation": {
+      "why_correct": "Direct application of rule (P1) to the specific case (P2). Marketing fits the condition, so the consequence follows.",
+      "why_wrong": {
+        "B": "The logic is straightforward and airtight."
+      },
+      "strategy_tip": "If A then B. A is true. Therefore B. This is modus ponens — one of the most basic valid argument forms."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "deduction",
+      "modus_ponens"
+    ]
+  },
+  {
+    "id": "wg_021",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "medium",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should the minimum wage in Nigeria be increased to ₦100,000/month?\n\nArgument: 'No, because inflation will just go up and make the increase worthless.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "A",
+    "explanation": "The inflationary effect of minimum wage increases is an economically substantive and relevant concern — a legitimate argument against the increase.",
+    "deep_explanation": {
+      "why_correct": "Relevant: directly addresses the proposal. Logical: inflation eroding real wages is a well-documented economic concern, not just opinion.",
+      "why_wrong": {
+        "B": "This is not anecdotal or irrelevant — it is based on economic principle."
+      },
+      "strategy_tip": "Arguments based on established economic, scientific, or social principles are strong — even if you disagree with them."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "argument_evaluation",
+      "economic"
+    ]
+  },
+  {
+    "id": "wg_022",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "easy",
+    "topic": "interpretation",
+    "question": "Data: 'In a school of 400 students, 240 play football and 180 play basketball. 80 play both.'\n\nConclusion: 340 students play at least one sport.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Using inclusion-exclusion: 240 + 180 − 80 = 340. The conclusion follows directly from the data.",
+    "deep_explanation": {
+      "why_correct": "A∪B = A+B−(A∩B) = 240+180−80 = 340.",
+      "why_wrong": {
+        "B": "The arithmetic is clear and follows from the data."
+      },
+      "strategy_tip": "Overlapping sets: total = A + B − both. This is the inclusion-exclusion principle."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "interpretation",
+      "sets",
+      "venn"
+    ]
+  },
+  {
+    "id": "wg_023",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Statement: 'A multinational corporation donated ₦500M to a university's engineering programme three months before the government awarded the company a major infrastructure contract.'\n\nInference: The donation was made to influence the government contract decision.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "C",
+    "explanation": "The sequence is suspicious but not conclusive. The donation could be genuine philanthropy. Motive cannot be proven from timing alone.",
+    "deep_explanation": {
+      "why_correct": "Temporal proximity suggests a link but doesn't prove intent. Without evidence of communication or quid pro quo, it's Insufficient Data.",
+      "why_wrong": {
+        "B": "Probably True implies we lean toward the corrupt motive — but we genuinely cannot determine that from timing alone.",
+        "A": "Far too strong — requires direct evidence of intent.",
+        "D": "The timing is suspicious, not clearly innocent.",
+        "E": "Would require proof of legitimate motive — not available."
+      },
+      "strategy_tip": "Intent cannot be inferred from action alone without supporting evidence. Suspicious timing ≠ proven motive."
+    },
+    "avg_time_seconds": 65,
+    "tags": [
+      "inference",
+      "intent",
+      "correlation"
+    ]
+  },
+  {
+    "id": "wg_024",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "hard",
+    "topic": "deduction",
+    "question": "Premises: 'All board members are either investors or executives. No investor has served less than 5 years. Bello has served 3 years.'\n\nConclusion: If Bello is a board member, he must be an executive.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Board members = investors OR executives. Investors must have 5+ years. Bello has 3 years → can't be investor → must be executive.",
+    "deep_explanation": {
+      "why_correct": "If Bello is a board member, he fits one of two categories. He cannot be an investor (too few years served). Therefore he must be an executive.",
+      "why_wrong": {
+        "B": "The logical elimination is airtight: investor is ruled out, executive is the only option."
+      },
+      "strategy_tip": "Elimination logic: when only two options exist and one is ruled out, the other must be true. A or B. Not A. Therefore B."
+    },
+    "avg_time_seconds": 60,
+    "tags": [
+      "deduction",
+      "elimination",
+      "multi_premise"
+    ]
+  },
+  {
+    "id": "wg_025",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "hard",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should banks in Nigeria be required to lend at least 30% of their portfolio to SMEs?\n\nArgument: 'Yes, because small businesses are the backbone of the Nigerian economy and deserve support.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "B",
+    "explanation": "'Deserve support' is an emotional appeal. It doesn't address whether mandatory lending ratios are the right mechanism or whether they are practical.",
+    "deep_explanation": {
+      "why_correct": "Emotional language ('deserve', 'backbone') without specific policy rationale makes this weak. It doesn't explain WHY mandatory lending at 30% is the solution.",
+      "why_wrong": {
+        "A": "While SMEs are important, 'they deserve it' is not a logical argument for this SPECIFIC policy mechanism."
+      },
+      "strategy_tip": "'X deserves Y' and 'X is important' are emotional, not logical arguments. Strong policy arguments address mechanism, feasibility, and evidence."
+    },
+    "avg_time_seconds": 50,
+    "tags": [
+      "argument_evaluation",
+      "emotional_appeal"
+    ]
+  },
+  {
+    "id": "wg_n01",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "easy",
+    "topic": "inference",
+    "question": "Statement: 'Only 8 of the 50 students who sat the entrance exam were admitted.'\n\nInference: Most students who sat the exam were not admitted.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "A",
+    "explanation": "42 out of 50 not admitted = 84%. This is a mathematical certainty from the data.",
+    "deep_explanation": {
+      "why_correct": "8 admitted, 42 not. 42/50 = 84% not admitted. 'Most' (>50%) not admitted is mathematically certain.",
+      "why_wrong": {
+        "B": "This is not 'probably' — it is definitively true from the numbers",
+        "C": "We have complete data",
+        "D": "Completely contradicts the numbers",
+        "E": "Directly contradicts the data"
+      },
+      "strategy_tip": "When the conclusion follows with mathematical certainty from the given numbers, it is TRUE."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "inference",
+      "mathematical"
+    ]
+  },
+  {
+    "id": "wg_n02",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "medium",
+    "topic": "inference",
+    "question": "Statement: 'Company X's revenue grew 30% last year. The CEO announced this as a record achievement.'\n\nInference: Company X has never before achieved 30% revenue growth.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "C",
+    "explanation": "'Record' could mean other things (record absolute amount, not record rate). And we don't know the company's history.",
+    "deep_explanation": {
+      "why_correct": "Without knowing all prior years' growth rates, we cannot determine this is a new record.",
+      "why_wrong": {
+        "A": "Requires knowing all prior years — not given",
+        "B": "'Probably' assumes 'record' means growth rate — not certain",
+        "D": "We have no data suggesting it's NOT a record",
+        "E": "Would require proof it's NOT a record"
+      },
+      "strategy_tip": "'Record' is ambiguous — could mean highest revenue ever, not highest growth rate. Insufficient data to conclude."
+    },
+    "avg_time_seconds": 50,
+    "tags": [
+      "inference",
+      "ambiguity"
+    ]
+  },
+  {
+    "id": "wg_n03",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Statement: 'The number of female engineers in Nigeria increased from 8,000 to 11,200 between 2018 and 2023. Total engineers grew from 80,000 to 100,000 over the same period.'\n\nInference: The proportion of female engineers increased.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "A",
+    "explanation": "2018: 8000/80000=10%. 2023: 11200/100000=11.2%. Proportion increased.",
+    "deep_explanation": {
+      "why_correct": "10% → 11.2%. Mathematical fact from the data.",
+      "why_wrong": {
+        "B": "This is mathematically certain — not 'probably'",
+        "C": "We have all data needed",
+        "D": "Directly contradicts the calculation",
+        "E": "Directly contradicts the calculation"
+      },
+      "strategy_tip": "Calculate both proportions: before and after. If they differ, conclude accordingly. This is a mathematical truth."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "inference",
+      "proportions"
+    ]
+  },
+  {
+    "id": "wg_n04",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "medium",
+    "topic": "inference",
+    "question": "Statement: 'The Abuja branch won the customer service award for the third consecutive year.'\n\nInference: The Abuja branch consistently provides excellent customer service.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "B",
+    "explanation": "Three consecutive wins strongly suggests consistent excellence, but 'consistently' across ALL time is not proven.",
+    "deep_explanation": {
+      "why_correct": "Three years in a row is strong evidence of consistent performance. Probably True is appropriate.",
+      "why_wrong": {
+        "A": "True requires certainty — before those 3 years and in future years is unknown",
+        "C": "Three consecutive wins IS suggestive data",
+        "D": "The data supports, not contradicts, this conclusion",
+        "E": "Directly contradicts the evidence"
+      },
+      "strategy_tip": "Repeated performance is strong (Probably True) but not absolute proof of ALL-time consistency (True)."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "inference",
+      "repeated_evidence"
+    ]
+  },
+  {
+    "id": "wg_n05",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Statement: 'Employees who received coaching scored 28% higher on their next performance review. 60% of employees received coaching.'\n\nInference: Performance reviews across the company improved.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "B",
+    "explanation": "60% improved by 28%. The other 40% are unknown. Overall company average likely improved, but not certain by how much.",
+    "deep_explanation": {
+      "why_correct": "60% improved significantly. Even if 40% stayed flat, the overall average very likely improved.",
+      "why_wrong": {
+        "A": "True — we'd need all employees' data for certainty",
+        "C": "60% of employees improving is meaningful data",
+        "D": "60% showing improvement makes overall decline unlikely",
+        "E": "Contradicts the data"
+      },
+      "strategy_tip": "When a large majority improves, the overall likely improves (Probably True), but we lack data on the 40%."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "inference",
+      "partial_data"
+    ]
+  },
+  {
+    "id": "wg_n06",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "easy",
+    "topic": "inference",
+    "question": "Statement: 'The meeting was scheduled for 3pm. It is now 3:45pm and the meeting has not started.'\n\nInference: The meeting started late.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "C",
+    "explanation": "The meeting may not have started yet (still waiting) OR it was cancelled. We cannot conclude it 'started late'.",
+    "deep_explanation": {
+      "why_correct": "'Not started' does not mean 'started late' — it could be delayed, postponed, or cancelled entirely.",
+      "why_wrong": {
+        "A": "We don't know if it started at all",
+        "B": "'Started late' requires it to have actually started",
+        "D": "Could still start soon",
+        "E": "We have no information either way"
+      },
+      "strategy_tip": "'Did not start by 3:45' ≠ 'started late'. The meeting might not start at all."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "inference",
+      "careful_reading"
+    ]
+  },
+  {
+    "id": "wg_n07",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "medium",
+    "topic": "inference",
+    "question": "Statement: 'A survey of 1,000 Lagos residents found 65% prefer Brand A over Brand B for household cleaning products.'\n\nInference: Most Nigerian consumers prefer Brand A.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "C",
+    "explanation": "Lagos is one city. Nigeria has 36 states. A Lagos sample cannot represent all Nigerian consumers.",
+    "deep_explanation": {
+      "why_correct": "Lagos residents ≠ all Nigerians. Preferences may vary by region.",
+      "why_wrong": {
+        "A": "Would require national representative sample",
+        "B": "Lagos alone is insufficient for national conclusions",
+        "D": "We have no evidence against Brand A either",
+        "E": "Would require contrary evidence"
+      },
+      "strategy_tip": "Geographic sampling: conclusions can only be drawn about the population ACTUALLY sampled."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "inference",
+      "generalisation"
+    ]
+  },
+  {
+    "id": "wg_n08",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Statement: 'The accused was seen entering the building at 9pm. The crime was committed between 9pm and 10pm. The accused claims to have left at 9:05pm.'\n\nInference: The accused committed the crime.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "C",
+    "explanation": "Being in the building during the window is suspicious but not proof. The 9:05pm claim may or may not be true.",
+    "deep_explanation": {
+      "why_correct": "Presence during the crime window doesn't prove guilt. Many people could have been in the building.",
+      "why_wrong": {
+        "A": "Presence ≠ guilt. Requires much more evidence",
+        "B": "Opportunity without evidence of motive or action = insufficient",
+        "D": "The opportunity does exist",
+        "E": "Would require alibi or contrary evidence"
+      },
+      "strategy_tip": "Watson-Glaser requires strict logical reasoning. Opportunity alone does not prove guilt."
+    },
+    "avg_time_seconds": 55,
+    "tags": [
+      "inference",
+      "legal_reasoning"
+    ]
+  },
+  {
+    "id": "wg_n09",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "medium",
+    "topic": "assumption",
+    "question": "Statement: 'The government should reduce import duties to lower the cost of living.'\n\nAssumption: Lower import duties will lead to lower prices for consumers.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The policy only makes sense if reduced duties lead to lower consumer prices — an unstated but critical assumption.",
+    "deep_explanation": {
+      "why_correct": "Without this assumption, reducing duties has no link to cost of living.",
+      "why_wrong": {
+        "B": "If duties fell but prices stayed the same (e.g. retailers kept profits), the policy would fail"
+      },
+      "strategy_tip": "'A causes B' arguments assume the causal link. That link is always unstated."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "assumption",
+      "policy"
+    ]
+  },
+  {
+    "id": "wg_n10",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "hard",
+    "topic": "assumption",
+    "question": "Statement: 'Investment in renewable energy now will save costs in the long run.'\n\nAssumption: The long-term savings will outweigh the current investment costs.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "'Will save costs' implicitly requires future savings to exceed present costs — the break-even assumption.",
+    "deep_explanation": {
+      "why_correct": "The statement makes no sense if savings are less than costs. Break-even is assumed.",
+      "why_wrong": {
+        "B": "If future savings were less than current costs, the statement would be false"
+      },
+      "strategy_tip": "'X now will save in the long run' assumes net positive return. This is always an unstated economic assumption."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "assumption",
+      "investment"
+    ]
+  },
+  {
+    "id": "wg_n11",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "medium",
+    "topic": "assumption",
+    "question": "Statement: 'Children should learn coding in school because it will help them get jobs.'\n\nAssumption: Coding skills will remain relevant in the job market when these children enter the workforce.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The future job relevance of coding is unstated but necessary — if coding becomes obsolete, the argument fails.",
+    "deep_explanation": {
+      "why_correct": "The word 'will' projects coding's value into the future. That future relevance is assumed.",
+      "why_wrong": {
+        "B": "If AI automated all coding, the argument for teaching coding would collapse"
+      },
+      "strategy_tip": "Future-oriented arguments always assume conditions in the future will favour the proposed action."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "assumption",
+      "future"
+    ]
+  },
+  {
+    "id": "wg_n12",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "easy",
+    "topic": "assumption",
+    "question": "Statement: 'We should advertise on radio to reach older customers.'\n\nAssumption: Older customers listen to radio.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The strategy only works if the target audience actually uses the channel being advertised on.",
+    "deep_explanation": {
+      "why_correct": "If older customers didn't listen to radio, advertising there would not reach them.",
+      "why_wrong": {
+        "B": "Without this assumption, radio advertising has no connection to reaching older customers"
+      },
+      "strategy_tip": "Media strategy arguments always assume the chosen medium reaches the target audience."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "assumption",
+      "advertising"
+    ]
+  },
+  {
+    "id": "wg_n13",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "hard",
+    "topic": "assumption",
+    "question": "Statement: 'Stricter penalties for corruption will reduce corrupt behaviour among public officials.'\n\nAssumption: Public officials are deterred from corruption by fear of punishment.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The entire deterrence logic requires assuming officials are rational actors who respond to incentives.",
+    "deep_explanation": {
+      "why_correct": "If officials were not deterred by penalties (e.g. due to low detection probability), the policy would fail.",
+      "why_wrong": {
+        "B": "If punishment had no deterrent effect, stricter penalties would not reduce corruption"
+      },
+      "strategy_tip": "Deterrence arguments assume the target group: (1) is aware of penalties, (2) rationally weighs them, (3) changes behaviour accordingly."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "assumption",
+      "deterrence"
+    ]
+  },
+  {
+    "id": "wg_n14",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "easy",
+    "topic": "deduction",
+    "question": "Premises: 'All successful applicants must have a degree. Ngozi has a degree.'\n\nConclusion: Ngozi is a successful applicant.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "B",
+    "explanation": "Having a degree is necessary but not sufficient. Other requirements may exist.",
+    "deep_explanation": {
+      "why_correct": "The rule says successful applicants HAVE degrees — not that degree-holders ARE successful.",
+      "why_wrong": {
+        "A": "This would require: only degree-holders can be successful, AND Ngozi's other attributes also qualify"
+      },
+      "strategy_tip": "Necessary vs sufficient: degree is NECESSARY for success, not SUFFICIENT. Other conditions may be required."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "deduction",
+      "sufficient_necessary"
+    ]
+  },
+  {
+    "id": "wg_n15",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "medium",
+    "topic": "deduction",
+    "question": "Premises: 'All team leaders attended the retreat. Some team leaders manage remote teams. All remote team managers use collaboration tools.'\n\nConclusion: Some people who attended the retreat use collaboration tools.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Team leaders → attended retreat. Some team leaders manage remote → those use collaboration tools. Those also attended retreat.",
+    "deep_explanation": {
+      "why_correct": "Chain: Some TL → remote managers → use tools AND attended retreat. So some retreat attendees use tools.",
+      "why_wrong": {
+        "B": "The three-step chain is valid: those specific team leaders attended retreat AND use tools"
+      },
+      "strategy_tip": "Multi-step syllogisms: trace the chain carefully. Those who manage remote teams: attended retreat + use tools."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "deduction",
+      "chain_syllogism"
+    ]
+  },
+  {
+    "id": "wg_n16",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "hard",
+    "topic": "deduction",
+    "question": "Premises: 'Only board-approved projects receive funding. No project submitted after June receives board approval. This project was submitted in August.'\n\nConclusion: This project will not receive funding.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "August > June → not board approved. Not board approved → no funding.",
+    "deep_explanation": {
+      "why_correct": "August submission → not approved (P2). Not approved → no funding (P1 contrapositive). Therefore no funding.",
+      "why_wrong": {
+        "B": "The chain of deduction is complete and valid"
+      },
+      "strategy_tip": "Two premises chain: late submission → no approval → no funding. The conclusion follows necessarily."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "deduction",
+      "chain"
+    ]
+  },
+  {
+    "id": "wg_n17",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "medium",
+    "topic": "deduction",
+    "question": "Premises: 'Some audit findings led to disciplinary action. All disciplinary actions were documented.'\n\nConclusion: Some audit findings were documented.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Some audit findings → disciplinary action → documented. Those audit findings ARE documented.",
+    "deep_explanation": {
+      "why_correct": "The subset of audit findings that led to disciplinary actions were also documented.",
+      "why_wrong": {
+        "B": "Those specific audit findings that triggered action are in the documented set"
+      },
+      "strategy_tip": "Some A → B → C. Therefore some A → C. The 'some' qualifier carries through."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "deduction",
+      "syllogism"
+    ]
+  },
+  {
+    "id": "wg_n18",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "easy",
+    "topic": "deduction",
+    "question": "Premises: 'No supplier with outstanding debts was invited to tender. ABC Supplies has outstanding debts.'\n\nConclusion: ABC Supplies was not invited to tender.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Rule: outstanding debts → not invited. ABC has debts → ABC not invited.",
+    "deep_explanation": {
+      "why_correct": "Direct application. The condition (debts) applies to ABC, so the consequence (not invited) applies.",
+      "why_wrong": {
+        "B": "The rule is universal ('no supplier') and ABC fits the condition"
+      },
+      "strategy_tip": "'No X with property P does Y' applied to a specific X with property P → that X does not do Y."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "deduction",
+      "universal_rule"
+    ]
+  },
+  {
+    "id": "wg_n19",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "medium",
+    "topic": "interpretation",
+    "question": "Data: 'Absenteeism fell 22% after the wellness programme launched. Productivity rose 14%. The programme cost ₦8M.'\n\nConclusion: The wellness programme was cost-effective.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "B",
+    "explanation": "We know the cost but not the financial value of the benefits (reduced absenteeism, higher productivity).",
+    "deep_explanation": {
+      "why_correct": "Without monetising the 22% and 14% improvements, we cannot determine cost-effectiveness.",
+      "why_wrong": {
+        "A": "To conclude cost-effectiveness we need: value of benefits > ₦8M. We only have % improvements, not ₦ values"
+      },
+      "strategy_tip": "Cost-effectiveness requires comparing costs and benefits in the same units. % improvements ≠ financial value."
+    },
+    "avg_time_seconds": 50,
+    "tags": [
+      "interpretation",
+      "cost_benefit"
+    ]
+  },
+  {
+    "id": "wg_n20",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "easy",
+    "topic": "interpretation",
+    "question": "Data: '120 candidates applied. 80 were shortlisted. 20 were offered positions.'\n\nConclusion: 1 in 6 applicants received a job offer.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "20/120 = 1/6. The calculation is straightforward.",
+    "deep_explanation": {
+      "why_correct": "20 ÷ 120 = 1/6. Mathematical fact.",
+      "why_wrong": {
+        "B": "The arithmetic is correct and the conclusion follows directly"
+      },
+      "strategy_tip": "Simple fraction: 20 out of 120 = 1/6. Always verify arithmetic before accepting or rejecting."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "interpretation",
+      "fractions"
+    ]
+  },
+  {
+    "id": "wg_n21",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "hard",
+    "topic": "interpretation",
+    "question": "Data: 'Brand awareness: 2020=34%, 2021=41%, 2022=38%, 2023=47%.'\n\nConclusion: Brand awareness has grown consistently each year.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "B",
+    "explanation": "2022 (38%) < 2021 (41%) — awareness fell that year. Not consistent growth.",
+    "deep_explanation": {
+      "why_correct": "Consistent growth requires every year to be higher than the last. 2022 dipped below 2021.",
+      "why_wrong": {
+        "A": "'Consistently' means every year. The 2021→2022 dip violates this"
+      },
+      "strategy_tip": "'Consistently' = without exception. One counter-example (2022 < 2021) disproves consistency."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "interpretation",
+      "trend"
+    ]
+  },
+  {
+    "id": "wg_n22",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "medium",
+    "topic": "interpretation",
+    "question": "Data: 'Of 200 surveyed employees: 140 are satisfied with salary, 110 are satisfied with management, 70 are satisfied with both.'\n\nConclusion: More than half are satisfied with at least one aspect.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Union = 140+110−70 = 180. 180/200 = 90% > 50%.",
+    "deep_explanation": {
+      "why_correct": "Inclusion-exclusion: 140+110−70=180. 180>100 (50% of 200). Follows.",
+      "why_wrong": {
+        "B": "The calculation clearly shows 90% satisfied with at least one aspect"
+      },
+      "strategy_tip": "At least one = union of sets. Use inclusion-exclusion: A+B−(A∩B)."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "interpretation",
+      "sets"
+    ]
+  },
+  {
+    "id": "wg_n23",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "medium",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should public universities in Nigeria charge higher tuition fees?\n\nArgument FOR: 'Yes, because quality education costs money and higher fees will fund better facilities and faculty.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "A",
+    "explanation": "The argument is relevant, proposes a logical mechanism (fees → better resources), and is not purely emotional.",
+    "deep_explanation": {
+      "why_correct": "Directly relevant. Provides causal reasoning. The resource-quality link is defensible.",
+      "why_wrong": {
+        "B": "The argument meets criteria: relevant, logical, evidence-based mechanism"
+      },
+      "strategy_tip": "Relevant + logical mechanism = strong. Even if you disagree with the policy, the argument is well-constructed."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "argument_evaluation",
+      "education"
+    ]
+  },
+  {
+    "id": "wg_n24",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "medium",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should social media platforms be regulated in Nigeria?\n\nArgument AGAINST: 'No, because my business relies on social media and regulation would hurt my revenue.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "B",
+    "explanation": "Personal business interest is self-serving and anecdotal — not a logical policy argument.",
+    "deep_explanation": {
+      "why_correct": "The argument: (1) is self-interested, (2) uses one person's situation for a national policy question, (3) lacks broader reasoning.",
+      "why_wrong": {
+        "A": "Relevant only to one individual, not to the policy question for all Nigerians"
+      },
+      "strategy_tip": "Self-serving arguments ('this hurts MY business') are weak. Policy arguments need systemic reasoning."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "argument_evaluation",
+      "regulation"
+    ]
+  },
+  {
+    "id": "wg_n25",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "hard",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should Artificial Intelligence be used to make hiring decisions in Nigerian companies?\n\nArgument FOR: 'Yes, because AI can process thousands of CVs consistently without human fatigue or bias.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "A",
+    "explanation": "The argument addresses two real, relevant benefits: scale and consistency/bias reduction.",
+    "deep_explanation": {
+      "why_correct": "Both points (fatigue and bias) are genuine, relevant advantages. The argument directly addresses the question.",
+      "why_wrong": {
+        "B": "Both claimed benefits are real and relevant to hiring quality"
+      },
+      "strategy_tip": "Two strong, relevant reasons in one argument = strong. Both are substantiated concerns in human hiring."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "argument_evaluation",
+      "AI"
+    ]
+  },
+  {
+    "id": "wg_n26",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "easy",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should Nigeria invest in nuclear energy?\n\nArgument AGAINST: 'No, nuclear energy is dangerous and everyone knows it.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "B",
+    "explanation": "'Everyone knows it' is an appeal to popular opinion, not evidence. The danger claim needs substantiation.",
+    "deep_explanation": {
+      "why_correct": "The argument relies on assertion ('dangerous') without specific evidence and uses a logical fallacy ('everyone knows').",
+      "why_wrong": {
+        "A": "'Everyone knows' = argumentum ad populum fallacy. Danger is not quantified or evidenced."
+      },
+      "strategy_tip": "Arguments using 'everyone knows', 'it's obvious', or similar phrases without evidence are weak."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "argument_evaluation",
+      "fallacy"
+    ]
+  },
+  {
+    "id": "wg_n27",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "hard",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should the Lagos State Government implement a congestion charge for cars entering the Island?\n\nArgument FOR: 'Yes, because similar schemes in London and Stockholm reduced traffic by 20-30% and improved air quality significantly.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "A",
+    "explanation": "Evidence from comparable cities with quantified outcomes is strong supporting evidence.",
+    "deep_explanation": {
+      "why_correct": "Real-world evidence from implemented schemes with measurable outcomes is exactly what strong arguments look like.",
+      "why_wrong": {
+        "B": "Empirical evidence from comparable implementations is the gold standard for policy arguments"
+      },
+      "strategy_tip": "Arguments backed by real-world evidence from comparable situations are strong. Quantified outcomes add credibility."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "argument_evaluation",
+      "evidence_based"
+    ]
+  },
+  {
+    "id": "wg_n28",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "easy",
+    "topic": "inference",
+    "question": "Statement: 'The new office policy requires all staff to wear ID badges at all times. Visitors must sign in at reception.'\n\nInference: Staff who forget their ID badge cannot enter the building.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "C",
+    "explanation": "The policy requires wearing badges but doesn't state entry is conditional on having one.",
+    "deep_explanation": {
+      "why_correct": "Wearing vs having access are different things. The consequence of forgetting is not stated.",
+      "why_wrong": {
+        "A": "Entry denial is not mentioned in the policy",
+        "B": "Probable but not stated",
+        "D": "Could be enforced",
+        "E": "Could be enforced"
+      },
+      "strategy_tip": "Watson-Glaser: conclusions must follow from what IS stated, not what seems reasonable."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "inference",
+      "policy"
+    ]
+  },
+  {
+    "id": "wg_n29",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "medium",
+    "topic": "inference",
+    "question": "Statement: 'Sales of product X fell 40% when the price was raised by 15%. Sales of product Y rose 5% despite a 10% price increase.'\n\nInference: Product X is more price-sensitive than product Y.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "A",
+    "explanation": "X: 15% price rise → 40% sales fall (highly elastic). Y: 10% price rise → 5% sales rise (inelastic). Mathematical certainty.",
+    "deep_explanation": {
+      "why_correct": "Price elasticity is clearly higher for X. This follows mathematically from the data.",
+      "why_wrong": {
+        "B": "This is mathematically certain, not just probable",
+        "C": "We have complete and clear data",
+        "D": "Contradicts the data",
+        "E": "Contradicts the data"
+      },
+      "strategy_tip": "When data directly measures a comparison (sensitivity), and the comparison is clear, choose TRUE."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "inference",
+      "price_elasticity"
+    ]
+  },
+  {
+    "id": "wg_n30",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Statement: 'In 2023, Company A's CEO earned ₦85M while the median employee salary was ₦2.4M. The pay ratio is 35:1.'\n\nInference: The CEO's pay is unjustified.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "C",
+    "explanation": "'Justified' is a value judgment. The ratio is a fact. Whether it's justified depends on values, performance, market data — none of which are given.",
+    "deep_explanation": {
+      "why_correct": "Pay justification requires context: market rates, performance, company size. None given.",
+      "why_wrong": {
+        "A": "Requires value judgment not in the data",
+        "B": "Still a value judgment",
+        "D": "Could be argued either way",
+        "E": "Could be argued either way"
+      },
+      "strategy_tip": "Facts (pay ratio) ≠ value judgments (justified). Missing context means Insufficient Data."
+    },
+    "avg_time_seconds": 45,
+    "tags": [
+      "inference",
+      "value_judgment"
+    ]
+  },
+  {
+    "id": "wg_n31",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "medium",
+    "topic": "inference",
+    "question": "Statement: 'The marketing team's budget was cut by 30% this year. The team still managed to increase brand awareness by 12%.'\n\nInference: The marketing team became more efficient this year.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "B",
+    "explanation": "Less money + better outcomes = probably more efficient. But other factors (market conditions, competitor retreat) could help.",
+    "deep_explanation": {
+      "why_correct": "The combination of reduced input and increased output strongly suggests efficiency improvement.",
+      "why_wrong": {
+        "A": "Could be external factors, not internal efficiency",
+        "C": "The data is suggestive enough for 'Probably True'",
+        "D": "Contradicts the data",
+        "E": "Contradicts the data"
+      },
+      "strategy_tip": "More output + less input = probably more efficient. Other factors make it 'probably' not 'certainly'."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "inference",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "wg_n32",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "easy",
+    "topic": "inference",
+    "question": "Statement: 'The factory produced 2,400 units last week. Quality control rejected 96 units as defective.'\n\nInference: The defect rate was 4%.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "A",
+    "explanation": "96/2400×100=4%. Mathematical certainty.",
+    "deep_explanation": {
+      "why_correct": "96÷2400=0.04=4%. Definite mathematical fact.",
+      "why_wrong": {
+        "B": "This is exact, not probable",
+        "C": "All data is given",
+        "D": "Contradicts the calculation",
+        "E": "Contradicts the calculation"
+      },
+      "strategy_tip": "When a conclusion follows mathematically from the given numbers, the answer is TRUE."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "inference",
+      "mathematical"
+    ]
+  },
+  {
+    "id": "wg_n33",
+    "module": "watson",
+    "subtype": "inference",
+    "difficulty": "hard",
+    "topic": "inference",
+    "question": "Statement: 'Students at School A who attend after-school tutoring score 18% higher than those who don't. School A is in a wealthy area.'\n\nInference: After-school tutoring causes higher scores at School A.",
+    "options": {
+      "A": "True",
+      "B": "Probably True",
+      "C": "Insufficient Data",
+      "D": "Probably False",
+      "E": "False"
+    },
+    "correct": "C",
+    "explanation": "Wealthier students may access tutoring AND have other advantages (home support, resources). Confounding variables make causation uncertain.",
+    "deep_explanation": {
+      "why_correct": "The wealth factor creates alternative explanations. Tutoring and scores may both be caused by wealth.",
+      "why_wrong": {
+        "A": "Causation requires ruling out confounds",
+        "B": "The wealthy area creates too much uncertainty for 'probably'",
+        "D": "The correlation exists; it's causation that's uncertain",
+        "E": "Contradicts existing data"
+      },
+      "strategy_tip": "Confounding variables (wealth) create insufficient data for causal conclusions."
+    },
+    "avg_time_seconds": 50,
+    "tags": [
+      "inference",
+      "confounding"
+    ]
+  },
+  {
+    "id": "wg_n34",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "easy",
+    "topic": "assumption",
+    "question": "'We should move to a four-day work week to improve employee wellbeing.'\n\nAssumption: A four-day week will actually improve employee wellbeing.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The recommendation is only valid if the change achieves the stated goal.",
+    "deep_explanation": {
+      "why_correct": "If a four-day week didn't improve wellbeing, the proposal would be pointless.",
+      "why_wrong": {
+        "B": "The effectiveness of the measure is the core unstated premise"
+      },
+      "strategy_tip": "'X will achieve Y' arguments always assume X is effective at achieving Y."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "assumption",
+      "policy"
+    ]
+  },
+  {
+    "id": "wg_n35",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "medium",
+    "topic": "assumption",
+    "question": "'Nigerians should study abroad to gain global perspective.'\n\nAssumption: Studying abroad provides experiences that cannot be obtained in Nigeria.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "If global perspective could be obtained equally well in Nigeria, the 'abroad' recommendation has no special basis.",
+    "deep_explanation": {
+      "why_correct": "The 'should go abroad' implies something unique is available there.",
+      "why_wrong": {
+        "B": "If Nigerian universities offered identical global exposure, 'abroad' would be unnecessary"
+      },
+      "strategy_tip": "Comparative recommendations ('should go to X') assume X offers something unavailable at home."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "assumption",
+      "education"
+    ]
+  },
+  {
+    "id": "wg_n36",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "hard",
+    "topic": "assumption",
+    "question": "'Outsourcing our payroll to a specialist firm will save us money in the long run.'\n\nAssumption: The cost savings from outsourcing will outweigh the fees paid to the specialist firm.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "'Save money in the long run' requires net savings after paying fees — the comparison is assumed.",
+    "deep_explanation": {
+      "why_correct": "If fees exceeded savings, outsourcing would cost more, not less.",
+      "why_wrong": {
+        "B": "Without this assumption, 'save money' claim collapses"
+      },
+      "strategy_tip": "'X saves money in the long run' always assumes: long-term savings > cost of X."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "assumption",
+      "cost_benefit"
+    ]
+  },
+  {
+    "id": "wg_n37",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "medium",
+    "topic": "assumption",
+    "question": "'The new manager turned the department around. Promotions are clearly merit-based here.'\n\nAssumption: The manager was promoted based on merit.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "The leap from 'manager succeeded' to 'promotions are merit-based' requires assuming this manager's promotion was merit-based.",
+    "deep_explanation": {
+      "why_correct": "Without assuming this manager earned the promotion on merit, their success doesn't prove merit-based culture.",
+      "why_wrong": {
+        "B": "The argument uses the manager as evidence of a merit system — requiring their promotion was merit-based"
+      },
+      "strategy_tip": "Arguments that use a specific case as proof of a general rule assume the case fits the rule."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "assumption",
+      "logic"
+    ]
+  },
+  {
+    "id": "wg_n38",
+    "module": "watson",
+    "subtype": "assumption",
+    "difficulty": "easy",
+    "topic": "assumption",
+    "question": "'We should hire more staff to handle our growing workload.'\n\nAssumption: More staff will be able to handle the additional workload.",
+    "options": {
+      "A": "Assumption is made",
+      "B": "Assumption is not made"
+    },
+    "correct": "A",
+    "explanation": "Hiring alone doesn't help if staff can't handle the work (wrong skills, poor systems, etc.).",
+    "deep_explanation": {
+      "why_correct": "The recommendation only makes sense if new staff can actually do the work.",
+      "why_wrong": {
+        "B": "If new hires couldn't handle the workload, the solution would fail"
+      },
+      "strategy_tip": "'Add resource X to solve problem Y' assumes X is capable of solving Y."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "assumption",
+      "HR"
+    ]
+  },
+  {
+    "id": "wg_n39",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "easy",
+    "topic": "deduction",
+    "question": "Premises: 'Some engineers are project managers. All project managers are certified professionals.'\n\nConclusion: Some engineers are certified professionals.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Those engineers who are project managers are also certified. 'Some engineers → certified' follows.",
+    "deep_explanation": {
+      "why_correct": "Some engineers=PM, all PM=certified → those engineers=certified. 'Some engineers are certified'.",
+      "why_wrong": {
+        "B": "The subset of engineers who are PMs inherits the certified status"
+      },
+      "strategy_tip": "Some A=B, all B=C → some A=C. Valid syllogism."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "deduction",
+      "syllogism"
+    ]
+  },
+  {
+    "id": "wg_n40",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "medium",
+    "topic": "deduction",
+    "question": "Premises: 'No employee received a bonus who missed more than 3 days. Chima received a bonus.'\n\nConclusion: Chima missed 3 or fewer days.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Contrapositive: if you got a bonus, you didn't miss more than 3 days → missed ≤ 3 days.",
+    "deep_explanation": {
+      "why_correct": "Received bonus → missed ≤ 3 days. Chima received bonus → Chima ≤ 3 days absent.",
+      "why_wrong": {
+        "B": "The contrapositive is valid and applies directly"
+      },
+      "strategy_tip": "Contrapositive of 'No X (missing>3) gets bonus': 'Got bonus → missed ≤ 3'. Apply to Chima."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "deduction",
+      "contrapositive"
+    ]
+  },
+  {
+    "id": "wg_n41",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "hard",
+    "topic": "deduction",
+    "question": "Premises: 'All IT projects over ₦10M require board approval. Some IT projects are cloud migrations. No cloud migration has received board approval this year.'\n\nConclusion: No cloud migration over ₦10M has been undertaken this year.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Chain: cloud migration > ₦10M → requires board approval. No cloud migration approved → no cloud migration > ₦10M proceeded.",
+    "deep_explanation": {
+      "why_correct": "Projects >₦10M need board approval. No cloud migration approved. So no cloud migration >₦10M proceeded.",
+      "why_wrong": {
+        "B": "The three premises form a valid chain leading to this conclusion"
+      },
+      "strategy_tip": "Multi-premise: requirements + none approved → none over threshold proceeded."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "deduction",
+      "chain"
+    ]
+  },
+  {
+    "id": "wg_n42",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "medium",
+    "topic": "deduction",
+    "question": "Premises: 'All analysts have completed the data literacy course. Some data literacy graduates earn above ₦5M annually.'\n\nConclusion: Some analysts earn above ₦5M annually.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "B",
+    "explanation": "We know all analysts completed the course. We know SOME course graduates (not necessarily analysts) earn >₦5M. We cannot conclude those high earners are analysts.",
+    "deep_explanation": {
+      "why_correct": "The high-earning data literacy graduates may not be analysts — they could be from other roles.",
+      "why_wrong": {
+        "A": "We cannot link the high earners specifically to the analyst subset"
+      },
+      "strategy_tip": "'Some B are C' + 'All A are B' does NOT mean 'some A are C' unless B⊆A, which is not the case here."
+    },
+    "avg_time_seconds": 40,
+    "tags": [
+      "deduction",
+      "subset"
+    ]
+  },
+  {
+    "id": "wg_n43",
+    "module": "watson",
+    "subtype": "deduction",
+    "difficulty": "easy",
+    "topic": "deduction",
+    "question": "Premises: 'If a product fails quality check, it is recalled. Product Z failed quality check.'\n\nConclusion: Product Z is recalled.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "If A then B. A is true. Therefore B. Classic modus ponens.",
+    "deep_explanation": {
+      "why_correct": "P→Q. P(product Z failed). Therefore Q(recalled). Valid.",
+      "why_wrong": {
+        "B": "This is direct application of the conditional"
+      },
+      "strategy_tip": "Modus ponens: If P then Q. P is true. Q must be true."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "deduction",
+      "modus_ponens"
+    ]
+  },
+  {
+    "id": "wg_n44",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "easy",
+    "topic": "interpretation",
+    "question": "Data: '500 employees were surveyed. 310 are satisfied with their salary. 280 are satisfied with working conditions. 180 are satisfied with both.'\n\nConclusion: More employees are satisfied with salary than with working conditions.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "310 (salary) > 280 (conditions). Directly stated in data.",
+    "deep_explanation": {
+      "why_correct": "310 > 280. Factual comparison directly from data.",
+      "why_wrong": {
+        "B": "310 vs 280 — 310 is larger. Conclusion follows."
+      },
+      "strategy_tip": "Direct numerical comparison. Higher number = more satisfied."
+    },
+    "avg_time_seconds": 15,
+    "tags": [
+      "interpretation",
+      "comparison"
+    ]
+  },
+  {
+    "id": "wg_n45",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "medium",
+    "topic": "interpretation",
+    "question": "Data: 'Turnover in 2023: ₦240M. Cost of goods: ₦168M. Operating expenses: ₦42M.'\n\nConclusion: The operating profit margin was 12.5%.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Operating profit=240-168-42=₦30M. Margin=30/240=12.5%.",
+    "deep_explanation": {
+      "why_correct": "240-168-42=30. 30/240=12.5%. Conclusion follows.",
+      "why_wrong": {
+        "B": "The arithmetic gives exactly 12.5%"
+      },
+      "strategy_tip": "Operating profit=Revenue-COGS-OpEx. Margin=OpProfit/Revenue×100."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "interpretation",
+      "profit_margin"
+    ]
+  },
+  {
+    "id": "wg_n46",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "hard",
+    "topic": "interpretation",
+    "question": "Data: 'Of 100 projects: 40 were completed on time and on budget. 25 were on time but over budget. 20 were on budget but late. 15 were both late and over budget.'\n\nConclusion: More than half of projects had at least one problem.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "A",
+    "explanation": "Problems = late OR over budget = 25+20+15=60. 60>50. Conclusion follows.",
+    "deep_explanation": {
+      "why_correct": "Projects with at least one problem = 100-40=60. 60>50. Correct.",
+      "why_wrong": {
+        "B": "60 of 100 had at least one problem — over half"
+      },
+      "strategy_tip": "'At least one problem' = total − perfect. 100−40=60>50."
+    },
+    "avg_time_seconds": 20,
+    "tags": [
+      "interpretation",
+      "sets"
+    ]
+  },
+  {
+    "id": "wg_n47",
+    "module": "watson",
+    "subtype": "interpretation",
+    "difficulty": "medium",
+    "topic": "interpretation",
+    "question": "Data: 'Average transaction value: 2020=₦8,200, 2021=₦9,100, 2022=₦8,700, 2023=₦10,400.'\n\nConclusion: The trend in average transaction value has been consistently upward.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow"
+    },
+    "correct": "B",
+    "explanation": "2022 (₦8,700) < 2021 (₦9,100). Not consistently upward — there was a dip.",
+    "deep_explanation": {
+      "why_correct": "8,200→9,100→8,700 is a DROP. Not consistent increase.",
+      "why_wrong": {
+        "A": "'Consistently' means every year — the 2021→2022 dip breaks consistency"
+      },
+      "strategy_tip": "Consistently = without exception. Even one year's decline disproves consistent growth."
+    },
+    "avg_time_seconds": 25,
+    "tags": [
+      "interpretation",
+      "trend"
+    ]
+  },
+  {
+    "id": "wg_n48",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "easy",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should Nigeria implement a sugar tax?\n\nArgument FOR: 'Yes, because countries that implemented sugar taxes saw reduced sugar consumption and lower rates of diabetes.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "A",
+    "explanation": "Real-world evidence from comparable contexts showing measured outcomes makes this a strong argument.",
+    "deep_explanation": {
+      "why_correct": "Evidence-based, relevant, logical mechanism (sugar tax → less consumption → less diabetes).",
+      "why_wrong": {
+        "B": "This is exactly the type of evidence-based argument that is strong"
+      },
+      "strategy_tip": "Arguments backed by empirical evidence from comparable implementations are strong."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "argument_evaluation",
+      "evidence"
+    ]
+  },
+  {
+    "id": "wg_n49",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "medium",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should Nigerian employees be legally entitled to 25 days annual leave?\n\nArgument AGAINST: 'No, because companies cannot afford to have staff absent for so long.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "A",
+    "explanation": "The economic impact on employers is a legitimate and relevant counter-argument to mandatory leave.",
+    "deep_explanation": {
+      "why_correct": "Relevant to the issue. The productivity/cost impact is a substantive concern.",
+      "why_wrong": {
+        "B": "This addresses the real trade-off in the policy — employer cost vs employee benefit"
+      },
+      "strategy_tip": "Even if you support the policy, a valid opposing concern is a strong argument."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "argument_evaluation",
+      "policy"
+    ]
+  },
+  {
+    "id": "wg_n50",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "hard",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should Nigeria ban cryptocurrency trading?\n\nArgument FOR: 'Yes, because cryptocurrencies were invented outside Nigeria and we should not depend on foreign financial systems.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "B",
+    "explanation": "'Invented elsewhere' is irrelevant to whether banning is beneficial. Origin alone doesn't make something harmful.",
+    "deep_explanation": {
+      "why_correct": "Foreign origin is not a logical reason to ban something. Most modern technology was 'invented elsewhere'.",
+      "why_wrong": {
+        "A": "If foreign origin were sufficient reason to ban, Nigeria would ban all imported technology"
+      },
+      "strategy_tip": "Irrelevant premises (origin) make arguments weak regardless of topic."
+    },
+    "avg_time_seconds": 35,
+    "tags": [
+      "argument_evaluation",
+      "fallacy"
+    ]
+  },
+  {
+    "id": "wg_n51",
+    "module": "watson",
+    "subtype": "evaluation",
+    "difficulty": "medium",
+    "topic": "argument_evaluation",
+    "question": "Issue: Should performance-related pay be introduced for civil servants in Nigeria?\n\nArgument FOR: 'Yes, because it aligns incentives with outcomes and has reduced waste in the private sector.'",
+    "options": {
+      "A": "Strong argument",
+      "B": "Weak argument"
+    },
+    "correct": "A",
+    "explanation": "Incentive alignment is a sound economic argument. Private sector evidence provides relevant support.",
+    "deep_explanation": {
+      "why_correct": "Two strong points: theoretical (incentive alignment) and empirical (private sector evidence).",
+      "why_wrong": {
+        "B": "Both the theoretical basis and the empirical reference make this strong"
+      },
+      "strategy_tip": "Strong arguments combine logical principle with supporting evidence."
+    },
+    "avg_time_seconds": 30,
+    "tags": [
+      "argument_evaluation",
+      "HR"
+    ]
+  }
+]
